@@ -2,10 +2,10 @@
   <style>
     .mark { fill: none; stroke: #10ae90; stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100; }
     @media (prefers-reduced-motion: no-preference) {
-      .pencil { animation: write 6s ease-in-out infinite; }
-      .first { animation: first 6s ease-in-out infinite; }
-      .second { animation: second 6s ease-in-out infinite; }
-      .third { animation: third 6s ease-in-out infinite; }
+      .pencil { animation: write 5s ease-in-out; }
+      .first { animation: first 5s ease-in-out; }
+      .second { animation: second 5s ease-in-out; }
+      .third { animation: third 5s ease-in-out; }
       @keyframes write {
         0%, 3% { transform: translate(0, 0); }
         8% { transform: translate(-130px, -240px); }
@@ -20,22 +20,19 @@
         73%, 100% { transform: translate(0, 0); }
       }
       @keyframes first {
-        0%, 8% { stroke-dashoffset: 100; opacity: 1; }
-        12% { stroke-dashoffset: 72; opacity: 1; }
-        20%, 82% { stroke-dashoffset: 0; opacity: 1; }
-        94%, 100% { stroke-dashoffset: 0; opacity: 0; }
+        0%, 8% { stroke-dashoffset: 100; }
+        12% { stroke-dashoffset: 72; }
+        20%, 100% { stroke-dashoffset: 0; }
       }
       @keyframes second {
-        0%, 27% { stroke-dashoffset: 100; opacity: 1; }
-        31% { stroke-dashoffset: 72; opacity: 1; }
-        39%, 82% { stroke-dashoffset: 0; opacity: 1; }
-        94%, 100% { stroke-dashoffset: 0; opacity: 0; }
+        0%, 27% { stroke-dashoffset: 100; }
+        31% { stroke-dashoffset: 72; }
+        39%, 100% { stroke-dashoffset: 0; }
       }
       @keyframes third {
-        0%, 46% { stroke-dashoffset: 100; opacity: 1; }
-        50% { stroke-dashoffset: 72; opacity: 1; }
-        58%, 82% { stroke-dashoffset: 0; opacity: 1; }
-        94%, 100% { stroke-dashoffset: 0; opacity: 0; }
+        0%, 46% { stroke-dashoffset: 100; }
+        50% { stroke-dashoffset: 72; }
+        58%, 100% { stroke-dashoffset: 0; }
       }
     }
   </style>

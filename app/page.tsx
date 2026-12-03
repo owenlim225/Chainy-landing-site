@@ -5,6 +5,7 @@ import { FooterIsland } from './footer-island';
 import { SiteFooter } from './site-footer';
 import { BetaPhoneArt } from "./beta-phone-art";
 import { BookToPhone } from "./book-to-phone";
+import { MotionToggle } from "./motion-toggle";
 import { StoreSoon } from "./store-soon";
 
 const apk = "https://drive.google.com/drive/folders/1mlBSODqiGVck9tzz4bkKqnP7wGJxPH1Y?usp=sharing";
@@ -41,6 +42,7 @@ export default function Home() {
             <p className="intro">Try the Web3 world in Chainy, an offline Android adventure for learners ages <span className="age-range">12–17</span>.</p>
             <a className="button primary" href="#beta">Join the Android beta <span aria-hidden="true">↓</span></a>
             <a className="text-link hero-host" href="#host">For schools and community groups</a>
+            <MotionToggle />
           </div>
           <div className="hero-art">
             <Image src="/chainy/hero-vector.png" alt="Chainy and Cryptita look across the ocean toward a horizon of islands" width={1897} height={829} sizes="100vw" preload />
