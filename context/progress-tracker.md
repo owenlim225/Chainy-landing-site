@@ -136,6 +136,10 @@ Public deployment is outside the current spec.
 ## Page scrolling
 
 - Added GSAP easing for vertical wheel and trackpad scrolling, with native scrolling when reduced motion is enabled.
+- Added a 700 ms GSAP cubic ease-in for button-styled links to homepage sections.
+  These links keep their native jump when reduced motion is enabled or JavaScript is unavailable.
+- Passed lint and the production build.
+  Verified all five buttons in Edge and checked the rendered desktop and mobile layouts, focus, sticky-header offset, browser history, wheel interruption, and the keyboard skip link.
 
 ## Footer links and policy drafts
 
@@ -157,3 +161,9 @@ Public deployment is outside the current spec.
 
 - Removed 26 unreferenced public assets, including starter icons and superseded illustrations.
 - Verified production and development asset references, checked representative URLs on the development server, and passed lint and the production build.
+
+## Landing page review follow-up
+
+- Published the [implementation spec](landing-page-review-spec.md) as [GitHub issue #5](https://github.com/owenlim225/Chainy-landing-site/issues/5) with the `ready-for-agent` label.
+- The four phases cover beta and link fixes, motion and policy readiness, gameplay and page rhythm, and production optimization and polish.
+- Finalizing the Privacy and Terms drafts depends on project-owner confirmation of the outstanding policy facts.

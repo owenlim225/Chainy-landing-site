@@ -26,7 +26,7 @@ export default function WorldsPrototype() {
     };
     addEventListener("keydown", key); return () => removeEventListener("keydown", key);
   }, []);
-  return <section className="world-section" id="worlds" aria-labelledby="worlds-title"><div className="container">
+  return <section className="world-section" id="worlds" tabIndex={-1} aria-labelledby="worlds-title"><div className="container">
     <h2 id="worlds-title">Explore the worlds</h2>
     <div className={`worlds-prototype worlds-prototype-${variant}`}>
       {worlds.map((world, i) => <article className="worlds-prototype-item" key={world.name}>

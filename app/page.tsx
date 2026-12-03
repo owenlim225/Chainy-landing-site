@@ -64,7 +64,7 @@ export default function Home() {
           </article>
         </section>
 
-        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" aria-labelledby="worlds-title">
+        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" tabIndex={-1} aria-labelledby="worlds-title">
           <div className="container">
             <h2 id="worlds-title">Explore the worlds</h2>
             <ul className="world-list">
@@ -96,7 +96,7 @@ export default function Home() {
         </section>}
 
         <div className="container participation">
-          <section className="feature-row action-row beta" id="beta" aria-labelledby="beta-title">
+          <section className="feature-row action-row beta" id="beta" tabIndex={-1} aria-labelledby="beta-title">
             <div className="row-copy">
               <h2 id="beta-title">Join the Android beta</h2>
               <p>Download Chainy, play the Web3 world, then tell us what worked and where you got stuck. You can send feedback in English or Tagalog.</p>
@@ -125,7 +125,7 @@ export default function Home() {
               <Image className="school-art" src="/chainy/school.svg" alt="" width={520} height={360} sizes="(max-width: 700px) 85vw, 420px" />
             </div>
           </section>
-          <section className="feature-row action-row validators" id="validators" aria-labelledby="validators-title">
+          <section className="feature-row action-row validators" id="validators" tabIndex={-1} aria-labelledby="validators-title">
             <div className="row-copy">
               <h2 id="validators-title">Become a validator</h2>
               <p>Are you an educator or a professional in Web3, Blockchain, or AI? Choose one subject and review 50 questions for accuracy, clarity, and difficulty.</p>
