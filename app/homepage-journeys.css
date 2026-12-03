@@ -105,3 +105,11 @@
     margin-top: 42px;
   }
 }
+
+@media (pointer: coarse) {
+  .homepage .footer-socials a,
+  .homepage .chainy-footer .footer-up {
+    width: 44px;
+    min-height: 44px;
+  }
+}
