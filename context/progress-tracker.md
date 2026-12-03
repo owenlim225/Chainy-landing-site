@@ -205,3 +205,8 @@ Public deployment is outside the current spec.
 ## Worlds production selection
 
 - Promoted the alternating-row world previews to the production homepage.
+
+## Footer and button refinement
+
+- Implemented the [footer and button spec](footer-button-refinement-spec.md) with unboxed inline social links, a floating back-to-top arrow, and hard shadows on primary buttons.
+- Checked inline icons at phone and desktop widths and verified that keyboard activation returns focus to the top.

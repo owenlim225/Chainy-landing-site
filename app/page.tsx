@@ -1,3 +1,4 @@
+import { BackToTop } from "./back-to-top";
 import { SiteHeader } from "./site-header";
 import { WorldsSection } from "./worlds-section";
 import Image from "next/image";
@@ -129,6 +130,7 @@ export default function Home() {
 
       <FooterIsland />
       <SiteFooter />
+      <BackToTop />
     </div>
   );
 }

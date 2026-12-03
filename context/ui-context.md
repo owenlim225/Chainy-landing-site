@@ -25,11 +25,12 @@ Give Web3 a playable beta action in the worlds section, with warm yellow and lil
 Use the generated Explorer and world icons in the Giggle UI style, the supplied Chainy branding, and an actual gameplay capture.
 Give each pilot explanation, world, and participation path its own row.
 Alternate artwork sides on wider screens and stack copy above artwork on narrow screens.
-Use understated text links for header navigation and indigo filled buttons for the primary action in each participation row.
+Use understated text links for header navigation and raised indigo buttons with a hard shadow for primary actions.
 Place the Chainy wordmark directly on the light header and respect reduced motion for the Explorer entrance.
 Keep native links, visible keyboard focus, a skip link, and alternative text for informative artwork.
 Use illustrated animal avatars in the thank-you section.
-Keep the full-size illustrated island above the compact, icon-led footer.
+Keep the full-size illustrated island above the footer.
+Show small social icons inline beside each partner name and provide a floating back-to-top arrow after scrolling.
 Use still poses with reduced motion enabled and provide an accessible on-page pause control for repeating decoration.
 Use shared semantic colors for text, actions, and interaction states while leaving illustration palettes with their artwork.
 The repository-local [Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md) contains the approved illustration guidance.

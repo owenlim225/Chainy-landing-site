@@ -70,7 +70,13 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 .primary { background: var(--accent); color: white; }
 .primary:hover { background: var(--accent-hover); }
-.button:active { transform: translateY(2px); }
+:is(.button.primary, .site-header .header-action, .menu-toggle) {
+  box-shadow: 0 4px var(--accent-edge);
+}
+:is(.button.primary, .site-header .header-action, .menu-toggle):active {
+  translate: 0 2px;
+  box-shadow: 0 2px var(--accent-edge);
+}
 .text-link { color: var(--accent); font-weight: 850; text-underline-offset: 4px; }
 .text-link:hover { color: var(--accent-hover); }
 .actions { gap: 12px 22px; flex-wrap: wrap; margin-top: 22px; }
@@ -148,7 +154,7 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 @media (prefers-reduced-motion: reduce) {
   .button { transition: none; }
-  .button:active { transform: none; }
+  :is(.button.primary, .site-header .header-action, .menu-toggle):active { translate: none; }
 }
 
 /* The panorama sits behind the copy and fades into the next section. */

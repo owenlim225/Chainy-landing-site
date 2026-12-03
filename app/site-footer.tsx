@@ -4,16 +4,6 @@ import "./site-footer.css";
 export const chainyContact = "limosnerosherwin@gmail.com";
 
 const iconPaths = {
-  arrow: "M12 19V5m-6 6 6-6 6 6",
-  book: "M12 6v14m0-14C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Z",
-  compass: "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Zm-6-4-2 6-6 2 2-6 6-2Z",
-  phone: "M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm3 15h2",
-  group: "M16 20v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-4m-5-6a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3-3a3 3 0 0 1 0 6",
-  check: "M8 12l3 3 5-6m-4 13s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z",
-  globe: "M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0ZM2 12h20m-10-10a16 16 0 0 1 0 20 16 16 0 0 1 0-20Z",
-  mail: "M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm-2 3 9 6 9-6",
-  lock: "M6 10h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Zm2 0V7a4 4 0 0 1 8 0v3m-4 4v2",
-  file: "M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h6",
   links: "M10 14l4-4m-6 6-1 1a3 3 0 0 1-4-4l4-4a3 3 0 0 1 4 0m5-1 1-1a3 3 0 0 1 4 4l-4 4a3 3 0 0 1-4 0",
 };
 
@@ -66,25 +56,20 @@ export function SiteFooter() {
             <a href="mailto:cryptitaplays@gmail.com">Email Cryptita Plays</a>
             <div className="footer-socials" role="group" aria-label="Kamiyon Studio">
               <span>Kamiyon Studio</span>
-              <div>
-                <a href="https://www.facebook.com/KamiyonStudio" aria-label="Kamiyon Studio on Facebook" title="Facebook"><FooterIcon name="facebook" /></a>
-                <a href="https://www.youtube.com/@KamiyonStudio" aria-label="Kamiyon Studio on YouTube" title="YouTube"><FooterIcon name="youtube" /></a>
-                <a href="https://x.com/KamiyonStudio" aria-label="Kamiyon Studio on X" title="X"><FooterIcon name="x" /></a>
-              </div>
+              <a href="https://www.facebook.com/KamiyonStudio" aria-label="Kamiyon Studio on Facebook" title="Facebook"><FooterIcon name="facebook" /></a>
+              <a href="https://www.youtube.com/@KamiyonStudio" aria-label="Kamiyon Studio on YouTube" title="YouTube"><FooterIcon name="youtube" /></a>
+              <a href="https://x.com/KamiyonStudio" aria-label="Kamiyon Studio on X" title="X"><FooterIcon name="x" /></a>
             </div>
             <div className="footer-socials" role="group" aria-label="Cryptita Plays">
               <span>Cryptita Plays</span>
-              <div>
-                <a href="https://www.facebook.com/cryptitaplays" aria-label="Cryptita Plays on Facebook" title="Facebook"><FooterIcon name="facebook" /></a>
-                <a href="https://x.com/cryptitaplays" aria-label="Cryptita Plays on X" title="X"><FooterIcon name="x" /></a>
-                <a href="https://linktr.ee/cryptitaplays" aria-label="More Cryptita Plays socials" title="More socials"><FooterIcon name="links" /></a>
-              </div>
+              <a href="https://www.facebook.com/cryptitaplays" aria-label="Cryptita Plays on Facebook" title="Facebook"><FooterIcon name="facebook" /></a>
+              <a href="https://x.com/cryptitaplays" aria-label="Cryptita Plays on X" title="X"><FooterIcon name="x" /></a>
+              <a href="https://linktr.ee/cryptitaplays" aria-label="More Cryptita Plays socials" title="More socials"><FooterIcon name="links" /></a>
             </div>
           </section>
         </nav>
         <div className="footer-credit">
           <p>All rights reserved.</p>
-          <a className="footer-up" href="#top" aria-label="Back to top" title="Back to top">Back to top</a>
         </div>
       </div>
     </footer>
