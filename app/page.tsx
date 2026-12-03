@@ -117,7 +117,7 @@ export default function Home() {
               </div>
             </div>
             <div className="row-art">
-              <Image src="/chainy/host-art.png" alt="" width={512} height={512} sizes="(max-width: 700px) 66vw, 285px" />
+              <Image className="school-art" src="/chainy/school.svg" alt="" width={520} height={360} sizes="(max-width: 700px) 85vw, 420px" />
             </div>
           </section>
           <section className="feature-row action-row validators" id="validators" aria-labelledby="validators-title">

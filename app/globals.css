@@ -129,6 +129,7 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 .action-row + .action-row { border-top: 0; }
 .action-row.host { background: #fff2cf; }
+.row-art img.school-art { width: min(100%, 420px); }
 .action-row.validators { background: #f4effa; }
 .row-copy > .action-note { font-size: .9rem; }
 
@@ -159,6 +160,7 @@ h1 em { font-style: normal; color: var(--accent); }
   .world-art { min-height: 176px; }
   .world-art img { width: min(50%, 156px); }
   .action-row .row-art img { width: min(68%, 220px); }
+  .action-row .row-art img.school-art { width: min(100%, 340px); }
   .thank-you, .partner { align-items: flex-start; flex-direction: column; }
   .thank-you figure { flex-basis: auto; width: 135px; align-self: center; }
   .partner img { width: min(180px, 65%); }

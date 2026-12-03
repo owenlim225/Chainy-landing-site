@@ -81,6 +81,11 @@ Public deployment is outside the current spec.
 - Lint and the production build passed.
 - Added the Chainy wordmark inside the shared phone screen and kept the yellow download badge at its corner.
 
+## Host illustration follow-up
+
+- Replaced the Host illustration with a wider, editable school SVG, including a looping tree and roof highlight with a reduced-motion fallback.
+- Verified the production build and lint, and inspected the Host illustration in the desktop preview.
+
 ## Validator illustration follow-up
 
 - Recreated the checklist as a reusable SVG with a six-second pencil-writing loop and a still completed checklist for reduced motion.
