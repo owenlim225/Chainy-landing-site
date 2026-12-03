@@ -152,3 +152,8 @@ Public deployment is outside the current spec.
 - Lint and the production build passed.
 
 - Revised the world prototype with landscape phone frames, a shared illustrative HUD, and flatter Giggle UI-inspired minigame art. Design selection and visual verification remain pending.
+
+## Asset cleanup
+
+- Removed 26 unreferenced public assets, including starter icons and superseded illustrations.
+- Verified production and development asset references, checked representative URLs on the development server, and passed lint and the production build.
