@@ -1,0 +1,15 @@
+.worlds-prototype-item { display: flex; align-items: center; gap: 3rem; padding: 2rem 0; }
+.worlds-prototype-copy { flex: 1; }
+.worlds-prototype-copy h3 { font-size: 2rem; }
+.worlds-prototype-0 .worlds-prototype-item:nth-child(odd) { flex-direction: row-reverse; }
+.world-phone { flex:0 1 55%; width:100%; max-width:610px; padding:10px; border-radius:28px; background:#263a55; box-shadow:0 8px 0 #192a40; container-type:inline-size; }
+.world-phone-screen { position:relative; aspect-ratio:16/9; overflow:hidden; border-radius:20px; background:#dcefff; }
+.worlds-prototype .world-phone-screen > img { width:100%; height:100%; object-fit:contain; padding:18% 4% 2%; border-radius:0; }
+.world-hud { position:absolute; z-index:1; inset:3% 3% auto; display:flex; align-items:center; gap:2%; color:white; font-size:clamp(8px,2.2cqw,13px); line-height:1.15; }
+.world-hud-objective { width:34%; padding:2%; border-radius:7px; background:#3776c8; display:grid; gap:4px; }
+.world-hud-objective small { font-size:.8em; }
+.world-hud-progress { flex:1; text-align:center; background:#c8d8e4; border-radius:20px; color:#24436e; font-weight:800; }
+.world-hud-icons { display:flex; gap:3px; }
+.world-hud-icons span { display:grid; place-items:center; width:2em; height:2em; background:#53bde8; color:#fff3a8; border-radius:6px; font-weight:900; }
+.world-hud-timer { align-self:flex-start; font-weight:800; color:#24436e; }
+@media (max-width: 700px) { .worlds-prototype-item, .worlds-prototype-0 .worlds-prototype-item:nth-child(odd) { flex-direction: column; align-items: stretch; gap: 1.5rem; } .world-phone { max-width: none; } }

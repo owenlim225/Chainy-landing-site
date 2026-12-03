@@ -1,11 +1,10 @@
 import { SiteHeader } from "./site-header";
-import WorldsPrototype from "./worlds-prototype";
+import { WorldsSection } from "./worlds-section";
 import Image from "next/image";
 import Link from "next/link";
 import ReadingPrototype from "./reading-prototype";
 import { FooterIsland } from './footer-island';
 import { chainyContact, SiteFooter } from './site-footer';
-import { BookToPhone } from "./book-to-phone";
 import { BetaPhoneArt } from "./beta-phone-art";
 import { MotionToggle } from "./motion-toggle";
 import "./homepage-journeys.css";
@@ -15,11 +14,6 @@ const playtest = "https://forms.gle/sfaHHR5cVzp5dgtx9";
 const expertReview = "https://forms.gle/ZkNBuTKJkmGJHpCz5";
 const hostForm = "https://docs.google.com/forms/d/e/1FAIpQLSd8xFWsu_6Z2zAMS-QAFnit0sVLN-Ut_nLKg1BivljfDuYQcA/viewform";
 const encyclopedia = "https://www.bitgetapps.com/general-landing-static/client/img/blockchain4youth/web3.pdf";
-
-const worlds = [
-  { name: "Blockchain", icon: "blockchain", status: "Preview", description: "Discover how blocks connect and how networks check shared records." },
-  { name: "AI", icon: "ai", status: "Preview", description: "See how AI learns from examples and practice checking what it gets wrong." },
-];
 
 export default function Home() {
   return (
@@ -64,36 +58,7 @@ export default function Home() {
           </article>
         </section>
 
-        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" tabIndex={-1} aria-labelledby="worlds-title">
-          <div className="container">
-            <h2 id="worlds-title">Explore the worlds</h2>
-            <ul className="world-list">
-              <li className="feature-row art-left">
-                <div className="row-copy">
-                  <h3>Web3</h3>
-                  <p className="world-status playable">Playable beta</p>
-                  <p>Explore wallets, digital assets, and how to spot suspicious messages.</p>
-                  <div className="actions"><a className="button primary" href="#beta">Play the Web3 beta</a></div>
-                </div>
-                <div className="row-art practice-art">
-                  <BookToPhone />
-                </div>
-              </li>
-              {worlds.map((world) => (
-                <li className={`feature-row world-preview ${world.icon === "ai" ? "art-left" : ""}`} key={world.icon}>
-                  <div className="row-copy">
-                    <h3>{world.name}</h3>
-                    <p className="world-status">{world.status}</p>
-                    <p>{world.description}</p>
-                  </div>
-                  <div className={`row-art world-art ${world.icon}`}>
-                    <Image src={`/chainy/${world.icon}.png`} alt="" width={192} height={192} />
-                  </div>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>}
+        <WorldsSection />
 
         <div className="container participation">
           <section className="feature-row action-row beta" id="beta" tabIndex={-1} aria-labelledby="beta-title">
