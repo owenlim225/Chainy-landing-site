@@ -73,6 +73,14 @@ Public deployment is outside the current spec.
 - Replaced the portrait beta phone with an animated landscape SVG showing the island and download symbol.
 - The animation respects the visitor’s reduced-motion setting.
 
+## Book-to-phone animation
+
+- Published the [animation spec](book-to-phone-spec.md) as [GitHub issue #4](https://github.com/owenlim225/Chainy-landing-site/issues/4).
+- Replaced the practice illustration with a five-second SVG loop. The three cards fly in together before the book morphs into the landscape beta phone and back into an empty book.
+- Verified the homepage at 1440 and 390 pixels. Checked both morph directions, the empty reset, the next card flight, and stable layout.
+- Lint and the production build passed.
+- Added the Chainy wordmark inside the shared phone screen and kept the yellow download badge at its corner.
+
 ## Validator illustration follow-up
 
 - Recreated the checklist as a reusable SVG with a six-second pencil-writing loop and a still completed checklist for reduced motion.

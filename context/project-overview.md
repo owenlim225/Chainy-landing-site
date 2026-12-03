@@ -15,5 +15,6 @@ Game changes, a separate waitlist, and public hosting setup are outside this rel
 - [Landing-page spec](landing-page-spec.md)
 - [Pilot outreach and in-game thank-you spec](pilot-outreach-spec.md)
 - [Illustrated layout and contrast spec](illustrated-layout-spec.md)
+- [Book-to-phone animation spec](book-to-phone-spec.md)
 - [Research and verified destinations](landing-research.md)
 - [Delivery status](progress-tracker.md)

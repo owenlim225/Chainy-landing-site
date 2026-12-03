@@ -158,7 +158,7 @@ h1 em { font-style: normal; color: var(--accent); }
   .hero-art { width: min(80%, 310px); margin-inline: auto; }
   .world-art { min-height: 176px; }
   .world-art img { width: min(50%, 156px); }
-  .action-row .row-art img, .practice-art img { width: min(68%, 220px); }
+  .action-row .row-art img { width: min(68%, 220px); }
   .thank-you, .partner { align-items: flex-start; flex-direction: column; }
   .thank-you figure { flex-basis: auto; width: 135px; align-self: center; }
   .partner img { width: min(180px, 65%); }
@@ -208,3 +208,6 @@ h1 em { font-style: normal; color: var(--accent); }
 @keyframes beta-badge-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 @media (max-width: 700px) { .beta-phone { width: min(90%, 300px); } }
 @media (prefers-reduced-motion: reduce) { .beta-phone-float, .beta-download-badge { animation: none; } }
+
+.practice-art svg { display: block; width: min(100%, 340px); height: auto; }
+@media (max-width: 700px) { .practice-art svg { width: min(90%, 300px); } }
