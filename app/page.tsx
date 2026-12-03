@@ -62,7 +62,7 @@ export default function Home() {
               <figcaption>Gameplay from Chainy’s Web3 world</figcaption>
             </figure>
           </article>
-          <article className="feature-row">
+          <article className="feature-row art-left">
             <div className="row-copy">
               <h3>From reading to practice</h3>
               <p><cite>Code Like a Cook</cite> uses recipes to explain programming. The <a className="text-link" href={encyclopedia}><cite>Web3 Young Learners Encyclopedia</cite> (PDF)</a>, co-created by Cryptita Plays and Bitget, introduces wallets and other Web3 terms. In Chainy you collect terms and put them to use in minigames and quizzes.</p>

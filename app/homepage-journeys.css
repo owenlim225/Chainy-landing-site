@@ -1,6 +1,7 @@
+.homepage section[id],
 .homepage #story-title,
 .homepage #main {
-  scroll-margin-top: 112px;
+  scroll-margin-top: max(112px, calc(4.5rem + 40px));
 }
 
 .homepage .pilot-story,
@@ -68,6 +69,10 @@
 }
 
 @media (max-width: 700px) {
+  .homepage :is(h1, h2, h3) {
+    overflow-wrap: anywhere;
+  }
+
   .homepage .hero {
     min-height: 0;
     padding-bottom: clamp(225px, 48vw, 310px);
@@ -82,11 +87,11 @@
   }
 
   .homepage .world-preview {
-    grid-template-columns: minmax(0, 1fr) minmax(60px, 26%);
     gap: 12px;
   }
 
   .homepage .world-preview .world-art {
+    width: clamp(60px, 26%, 96px);
     min-height: 0;
     aspect-ratio: 1;
     border-radius: 16px;

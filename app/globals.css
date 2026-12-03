@@ -32,7 +32,6 @@ h1, h2, h3 { line-height: 1.06; font-weight: 950; letter-spacing: -.04em; text-w
 h2 { font-size: clamp(2rem, 4.4vw, 3.5rem); }
 h3 { font-size: clamp(1.8rem, 4vw, 3.1rem); }
 p { color: var(--copy); }
-section[id] { scroll-margin-top: 112px; }
 
 .container { width: min(1120px, calc(100% - 80px)); margin-inline: auto; }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 5px; }
@@ -142,9 +141,9 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 
 @media (max-width: 520px) {
-  .header-inner { gap: 10px; }
+  .header-inner { flex-wrap: wrap; gap: 4px 10px; }
   .brand img { width: 100px; }
-  nav { gap: 12px; }
+  .header-inner nav { flex: 1 0 min-content; justify-content: flex-end; gap: 12px; }
   nav .button { padding-inline: 0; font-size: .8rem; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -255,4 +254,4 @@ h1 em { font-style: normal; color: var(--accent); }
   .thanks-symbol.symbol-sparkle { right: 5%; bottom: 10%; }
   .thanks-symbol.symbol-leaf { left: 47%; top: 45%; }
 }
-@media (prefers-reduced-motion: reduce) { .friend-fox, .friend-rabbit, .friend-panda, .thanks-symbol { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .friend-fox, .friend-rabbit, .friend-panda, .thanks-friends .thanks-symbol { animation: none; } }

@@ -4,6 +4,13 @@ import { gsap } from "gsap";
 import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 import { useEffect } from "react";
 
+type SectionVisit = {
+  trigger: HTMLAnchorElement;
+  section: HTMLElement;
+  from: string;
+  reached: boolean;
+};
+
 export function SmoothScroll() {
   useEffect(() => {
     gsap.registerPlugin(ScrollToPlugin);
@@ -11,6 +18,10 @@ export function SmoothScroll() {
     let wheelTween: gsap.core.Tween | undefined;
     let sectionTween: gsap.core.Tween | undefined;
     let destination = window.scrollY;
+    let historyFrame = 0;
+    const visits = new Map<string, SectionVisit>();
+    const historySession = performance.now() + performance.timeOrigin;
+    let currentVisit: SectionVisit | undefined;
 
     function onSectionClick(event: MouseEvent) {
       if (!motion.matches || event.defaultPrevented || event.button !== 0 ||
@@ -26,14 +37,58 @@ export function SmoothScroll() {
 
       event.preventDefault();
       stopScroll();
-      if (window.location.hash !== hash) window.history.pushState(null, "", hash);
+      window.cancelAnimationFrame(historyFrame);
+      if (window.location.hash !== hash) {
+        currentVisit = { trigger: link, section, from: window.location.href, reached: false };
+        const chainySectionVisit = `${historySession}:${visits.size}`;
+        visits.set(chainySectionVisit, currentVisit);
+        window.history.pushState({ chainySectionVisit }, "", hash);
+      }
 
+      const visit = currentVisit;
       const offsetY = Number.parseFloat(getComputedStyle(section).scrollMarginTop) || 0;
       sectionTween = gsap.to(window, {
         scrollTo: { y: section, offsetY, autoKill: true },
         duration: 0.7,
         ease: "power2.in",
-        onComplete: () => section.focus({ preventScroll: true }),
+        onComplete: () => {
+          sectionTween = undefined;
+          if (visit) visit.reached = true;
+          section.focus({ preventScroll: true });
+        },
+        onInterrupt: () => { sectionTween = undefined; },
+      });
+    }
+
+    function onFocusIn() {
+      sectionTween?.kill();
+    }
+
+    function onHistoryChange(event: PopStateEvent) {
+      stopScroll();
+      window.cancelAnimationFrame(historyFrame);
+      const leaving = currentVisit;
+      const state: unknown = event.state;
+      currentVisit = state && typeof state === "object" && "chainySectionVisit" in state &&
+        typeof state.chainySectionVisit === "string" ? visits.get(state.chainySectionVisit) : undefined;
+      const entering = currentVisit;
+
+      // Let the browser restore the saved position before repairing an unfinished jump.
+      historyFrame = window.requestAnimationFrame(() => {
+        if (entering && !entering.reached) {
+          entering.section.scrollIntoView();
+          entering.section.focus({ preventScroll: true });
+          entering.reached = true;
+        } else if (leaving?.from === window.location.href &&
+            leaving.section.contains(document.activeElement)) {
+          leaving.trigger.focus({ preventScroll: true });
+        } else if (entering && !entering.section.contains(document.activeElement)) {
+          const top = entering.section.getBoundingClientRect().top;
+          const offset = Number.parseFloat(getComputedStyle(entering.section).scrollMarginTop) || 0;
+          if (Math.round(top) >= offset && top < window.innerHeight) {
+            entering.section.focus({ preventScroll: true });
+          }
+        }
       });
     }
 
@@ -80,16 +135,19 @@ export function SmoothScroll() {
     }
 
     document.addEventListener("click", onSectionClick);
-    window.addEventListener("popstate", stopScroll);
+    document.addEventListener("focusin", onFocusIn);
+    window.addEventListener("popstate", onHistoryChange);
     window.addEventListener("hashchange", stopScroll);
     window.addEventListener("wheel", onWheel, { passive: false });
     motion.addEventListener("change", stopScroll);
     return () => {
       document.removeEventListener("click", onSectionClick);
-      window.removeEventListener("popstate", stopScroll);
+      document.removeEventListener("focusin", onFocusIn);
+      window.removeEventListener("popstate", onHistoryChange);
       window.removeEventListener("hashchange", stopScroll);
       window.removeEventListener("wheel", onWheel);
       motion.removeEventListener("change", stopScroll);
+      window.cancelAnimationFrame(historyFrame);
       stopScroll();
     };
   }, []);
