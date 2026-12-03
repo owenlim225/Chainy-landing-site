@@ -61,15 +61,15 @@ h1 em { font-style: normal; color: var(--accent); }
   justify-content: center;
   gap: 12px;
   padding: 13px 20px;
-  border-radius: 14px;
+  border-radius: 12px;
   text-align: center;
   text-decoration: none;
   font-weight: 900;
   transition: background-color 150ms ease, transform 120ms ease, box-shadow 120ms ease;
 }
-.primary { background: var(--accent); color: white; box-shadow: 0 4px var(--accent-edge); }
+.primary { background: var(--accent); color: white; }
 .primary:hover { background: var(--accent-hover); }
-.button:active { transform: translateY(2px); box-shadow: 0 2px var(--accent-edge); }
+.button:active { transform: translateY(2px); }
 .text-link { color: var(--accent); font-weight: 850; text-underline-offset: 4px; }
 .text-link:hover { color: var(--accent-hover); }
 .actions { gap: 12px 22px; flex-wrap: wrap; margin-top: 22px; }
@@ -376,7 +376,7 @@ body:has(.footer-prototype) .partner, body:has(.footer-prototype) .site-footer {
 @media (max-width: 700px) {
   .thanks-celebration { display: block; min-height: 0; padding: 54px 18px 30px; }
   .thanks-celebration-copy { margin: auto; }
-  .thanks-friends { position: relative; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0; margin: 16px auto 0; }
+  .thanks-friends { position: relative; width: 100%; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0; margin: 16px auto 0; }
   .thanks-friend, .friend-panda { position: relative; inset: auto; width: min(30%, 130px); flex: 0 0 min(30%, 130px); }
   .symbol-star { left: 4%; top: 10%; }
   .symbol-heart { right: 5%; top: 10%; }
@@ -464,3 +464,34 @@ body:has(.footer-prototype) .partner, body:has(.footer-prototype) .site-footer {
 @media(prefers-reduced-motion:reduce) { .fp-float-icon { animation:none; } }
 .fp-float-icon { width:clamp(44px,5vw,72px); aspect-ratio:1; background-image:url('/chainy/footer-symbols-giggle.png'); background-size:200% 200%; }
 .fp-icon-book { background-position:0 0; } .fp-icon-bulb { background-position:100% 0; } .fp-icon-star { background-position:0 100%; } .fp-icon-gem { background-position:100% 100%; }
+
+/* Hero and sticky navigation. */
+.site-header { position: sticky; margin-bottom: -88px; height: 88px; background: transparent; border: 0; transition: background-color .2s, box-shadow .2s; }
+.site-header.is-scrolled, .site-header.menu-open { background: rgb(255 255 255 / 85%); box-shadow: 0 1px 12px rgb(33 47 72 / 10%); backdrop-filter: blur(12px); }
+.header-inner { min-height: 88px; }
+.site-header nav { margin-left: auto; gap: clamp(12px, 1.5vw, 24px); }
+.site-header nav a { color: var(--ink); font-weight: 800; text-decoration: none; white-space: nowrap; }
+.site-header nav a:hover { color: var(--accent); }
+.site-header nav .header-action { padding: 11px 15px; border-radius: 12px; background: var(--accent); color: white; }
+.site-header nav .header-action:hover { background: var(--accent-hover); color: white; }
+.menu-toggle { display: none; }
+.hero { min-height: 100svh; }
+.hero-copy { padding-top: clamp(105px, 13vh, 145px); }
+.hero-art img { width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
+.hero-art::after { background: linear-gradient(to bottom, rgb(225 247 255 / 55%) 0%, rgb(225 247 255 / 38%) 38%, transparent 65%, white 100%); }
+#story, #thanks { scroll-margin-top: 100px; }
+@media (max-width: 900px) {
+  .menu-toggle { display: block; margin-left: auto; border: 0; border-radius: 10px; padding: 10px 16px; color: white; background: var(--accent); font: inherit; font-weight: 800; cursor: pointer; }
+  .site-header nav { display: none; position: absolute; top: 80px; left: 16px; right: 16px; padding: 18px; border-radius: 16px; background: #fff; box-shadow: 0 12px 30px rgb(33 47 72 / 18%); }
+  .site-header nav.is-open { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .site-header nav a { padding: 10px 12px; }
+  .site-header nav .header-action { margin-top: 8px; text-align: center; }
+  .hero { min-height: 760px; }
+  .hero-copy { padding-top: 112px; }
+  .hero-art img { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .site-header { transition: none; } }
+.hero { background: #83d0f4; }
+.hero-art img { height: auto; width: 100%; bottom: 0; object-fit: contain; }
+.hero-art::after { background: linear-gradient(to bottom, rgb(225 247 255 / 35%) 0%, transparent 55%, transparent 94%, white 100%); }
+.hero-art img { animation: none !important; mask-image: linear-gradient(to bottom, transparent, black 15%); }

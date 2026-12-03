@@ -44,26 +44,26 @@ export function SiteFooter() {
         <nav className="footer-links" aria-label="Footer navigation">
           <section className="footer-explore">
             <h2>Explore</h2>
-            <a href="#story-title"><FooterIcon name="book" />Reading</a>
-            <a href="#worlds"><FooterIcon name="compass" />Game worlds</a>
-            <a href="#beta"><FooterIcon name="phone" />Android beta</a>
-            <a href="#host"><FooterIcon name="group" />Host playtest</a>
-            <a href="#validators"><FooterIcon name="check" />Validators</a>
+            <a href="#story-title">Reading</a>
+            <a href="#worlds">Game worlds</a>
+            <a href="#beta">Android beta</a>
+            <a href="#host">Host playtest</a>
+            <a href="#validators">Validators</a>
           </section>
           <section className="footer-about">
             <h2>About us</h2>
-            <a href="https://www.kamiyonstudio.com/"><FooterIcon name="globe" />Kamiyon Studio</a>
-            <a href="https://cryptitaplays.com/"><FooterIcon name="globe" />Cryptita Plays</a>
+            <a href="https://www.kamiyonstudio.com/">Kamiyon Studio</a>
+            <a href="https://cryptitaplays.com/">Cryptita Plays</a>
           </section>
           <section className="footer-policy">
             <h2>Privacy &amp; terms</h2>
-            <Link href="/privacy"><FooterIcon name="lock" />Privacy notice</Link>
-            <Link href="/terms"><FooterIcon name="file" />Terms of use</Link>
+            <Link href="/privacy">Privacy notice</Link>
+            <Link href="/terms">Terms of use</Link>
           </section>
           <section className="footer-connect">
             <h2>Connect</h2>
-            <a href={`mailto:${chainyContact}`}><FooterIcon name="mail" />Contact Chainy</a>
-            <a href="mailto:cryptitaplays@gmail.com"><FooterIcon name="mail" />Email Cryptita Plays</a>
+            <a href={`mailto:${chainyContact}`}>Contact Chainy</a>
+            <a href="mailto:cryptitaplays@gmail.com">Email Cryptita Plays</a>
             <div className="footer-socials" role="group" aria-label="Kamiyon Studio">
               <span>Kamiyon Studio</span>
               <div>
@@ -84,7 +84,7 @@ export function SiteFooter() {
         </nav>
         <div className="footer-credit">
           <p>All rights reserved.</p>
-          <a className="footer-up" href="#top" aria-label="Back to top" title="Back to top"><FooterIcon name="arrow" /></a>
+          <a className="footer-up" href="#top" aria-label="Back to top" title="Back to top">Back to top</a>
         </div>
       </div>
     </footer>

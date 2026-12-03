@@ -1,3 +1,4 @@
+import { SiteHeader } from "./site-header";
 import WorldsPrototype from "./worlds-prototype";
 import Image from "next/image";
 import ReadingPrototype from "./reading-prototype";
@@ -22,17 +23,7 @@ export default function Home() {
   return (
     <div id="top">
       <a className="skip-link" href="#main">Skip to content</a>
-      <header className="site-header">
-        <div className="container header-inner">
-          <a className="brand" href="#top">
-            <Image src="/chainy/logo.png" alt="Chainy" width={162} height={54} loading="eager" />
-          </a>
-          <nav aria-label="Main navigation">
-            <a className="button primary" href="#worlds">Explore the worlds</a>
-            <a className="button primary" href="#validators">For validators</a>
-          </nav>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main id="main">
         <section className="hero" aria-labelledby="hero-title">
@@ -43,11 +34,11 @@ export default function Home() {
             <a className="text-link hero-host" href="#host">For schools and community groups</a>
           </div>
           <div className="hero-art">
-            <Image src="/chainy/hero-vector.png" alt="Chainy and Cryptita look across the ocean toward a horizon of islands" width={1897} height={829} sizes="100vw" preload />
+            <Image src="/chainy/hero-panorama.png" alt="Chainy and Cryptita look across the ocean toward a horizon of islands" width={2172} height={724} sizes="100vw" preload />
           </div>
         </section>
 
-        <section className="container pilot-story" aria-labelledby="story-title">
+        <section className="container pilot-story" id="story" tabIndex={-1} aria-labelledby="story-title">
           <article className="reading-story">
             <h2 id="story-title">What happens after reading?</h2>
             <p>Cryptita Plays introduces Solidity through cooking in <a className="text-link" href="https://cryptitaplays.com/#learning"><cite>Code Like a Cook</cite></a> and explains key terms in its <a className="text-link" href="https://cryptitaplays.com/#learning"><cite>Web3 Young Learners Encyclopedia</cite></a>. The pilot asks whether young readers can use those ideas to decide what wallet information is safe to share.</p>
@@ -64,7 +55,7 @@ export default function Home() {
           </article>
         </section>
 
-        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" aria-labelledby="worlds-title">
+        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" tabIndex={-1} aria-labelledby="worlds-title">
           <div className="container">
             <h2 id="worlds-title">Explore the worlds</h2>
             <ul className="world-list">
@@ -96,7 +87,7 @@ export default function Home() {
         </section>}
 
         <div className="container participation">
-          <section className="feature-row action-row beta" id="beta" aria-labelledby="beta-title">
+          <section className="feature-row action-row beta" id="beta" tabIndex={-1} aria-labelledby="beta-title">
             <div className="row-copy">
               <h2 id="beta-title">Join the Android beta</h2>
               <p>Download Chainy, play the Web3 world, then tell us what worked and where you got stuck. You can send feedback in English or Tagalog.</p>
@@ -125,7 +116,7 @@ export default function Home() {
               <Image className="school-art" src="/chainy/school.svg" alt="" width={520} height={360} sizes="(max-width: 700px) 85vw, 420px" />
             </div>
           </section>
-          <section className="feature-row action-row validators" id="validators" aria-labelledby="validators-title">
+          <section className="feature-row action-row validators" id="validators" tabIndex={-1} aria-labelledby="validators-title">
             <div className="row-copy">
               <h2 id="validators-title">Become a validator</h2>
               <p>Are you an educator or a professional in Web3, Blockchain, or AI? Choose one subject and review 50 questions for accuracy, clarity, and difficulty.</p>
@@ -161,3 +152,4 @@ export default function Home() {
     </div>
   );
 }
+

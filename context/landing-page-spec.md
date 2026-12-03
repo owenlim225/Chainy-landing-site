@@ -30,6 +30,8 @@ Give the Android beta the most prominent action and make expert review accessibl
 ## Implementation Decisions
 
 - Use a single responsive page with native links and the supplied Chainy wordmark and app icon.
+- Animate button-styled links to homepage sections with a 700 ms GSAP cubic ease-in.
+  Use native anchor navigation when reduced motion is enabled.
 - Use the approved Giggle UI direction for original illustrations and an actual Chainy gameplay capture for the preview.
 - Present Web3 as the focus of this student playtest and all three worlds as subjects available for expert review.
 - Route the primary action to beta instructions containing the APK folder and student feedback form.

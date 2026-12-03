@@ -136,6 +136,10 @@ Public deployment is outside the current spec.
 ## Page scrolling
 
 - Added GSAP easing for vertical wheel and trackpad scrolling, with native scrolling when reduced motion is enabled.
+- Added a 700 ms GSAP cubic ease-in for button-styled links to homepage sections.
+  These links keep their native jump when reduced motion is enabled or JavaScript is unavailable.
+- Passed lint and the production build.
+  Verified all five buttons in Edge and checked the rendered desktop and mobile layouts, focus, sticky-header offset, browser history, wheel interruption, and the keyboard skip link.
 
 ## Footer links and policy drafts
 
@@ -157,3 +161,31 @@ Public deployment is outside the current spec.
 
 - Removed 26 unreferenced public assets, including starter icons and superseded illustrations.
 - Verified production and development asset references, checked representative URLs on the development server, and passed lint and the production build.
+
+## Landing page review follow-up
+
+- Published the [implementation spec](landing-page-review-spec.md) as [GitHub issue #5](https://github.com/owenlim225/Chainy-landing-site/issues/5) with the `ready-for-agent` label.
+- The four phases cover beta and link fixes, motion and policy readiness, gameplay and page rhythm, and production optimization and polish.
+- Finalizing the Privacy and Terms drafts depends on project-owner confirmation of the outstanding policy facts.
+
+## Hero and header navigation follow-up
+
+- Regenerated the island panorama and fitted the hero to the opening desktop viewport.
+- Added a transparent sticky header that gains a translucent white background on scroll, section links, participation buttons, and a responsive menu.
+- Verified the desktop hero and scrolled header, and checked the mobile menu and Escape behavior in the local browser.
+
+## Primer alignment follow-up
+
+- Published the [primer alignment spec](primer-alignment-spec.md) as [GitHub issue #8](https://github.com/owenlim225/Chainy-landing-site/issues/8).
+- Recorded the Canva primer as the main reference for homepage positioning and the owner-confirmed learning link for Code Like a Cook.
+- Reviewed all ten Canva slides and updated the spec with the reading-to-practice purpose, the Web3 pilot learning question, and the Blockchain and AI development status.
+
+## Closing section and footer refinement
+
+- Moved the closing invitation into the illustrated island and removed the floating wordmark.
+- Expanded footer spacing and simplified navigation links while retaining social icons.
+
+## Closing section responsive fix
+
+- Removed the white gap above the island and restored the mobile animal and symbol layout.
+- Blended the island sky into the thank-you section background.
