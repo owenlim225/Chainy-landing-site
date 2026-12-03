@@ -1,4 +1,8 @@
+import WorldsPrototype from "./worlds-prototype";
 import Image from "next/image";
+import ReadingPrototype from "./reading-prototype";
+import { FooterIsland } from './footer-island';
+import { SiteFooter } from './site-footer';
 import { BetaPhoneArt } from "./beta-phone-art";
 import { BookToPhone } from "./book-to-phone";
 import { StoreSoon } from "./store-soon";
@@ -47,7 +51,7 @@ export default function Home() {
           <article className="reading-story">
             <h2 id="story-title">What happens after reading?</h2>
             <p>Cryptita Plays introduces Solidity through cooking in <a className="text-link" href="https://cryptitaplays.com/#learning"><cite>Code Like a Cook</cite></a> and explains key terms in its <a className="text-link" href="https://cryptitaplays.com/#learning"><cite>Web3 Young Learners Encyclopedia</cite></a>. The pilot asks whether young readers can use those ideas to decide what wallet information is safe to share.</p>
-            <Image src="/chainy/reading-open-books.png" alt="Chainy and Cryptita reading books together" width={1536} height={1024} sizes="(max-width: 700px) 90vw, 720px" />
+            <ReadingPrototype />
           </article>
           <article className="feature-row">
             <div className="row-copy">
@@ -60,7 +64,7 @@ export default function Home() {
           </article>
         </section>
 
-        <section className="world-section" id="worlds" aria-labelledby="worlds-title">
+        {process.env.NODE_ENV !== "production" ? <WorldsPrototype /> : <section className="world-section" id="worlds" aria-labelledby="worlds-title">
           <div className="container">
             <h2 id="worlds-title">Explore the worlds</h2>
             <ul className="world-list">
@@ -89,7 +93,7 @@ export default function Home() {
               ))}
             </ul>
           </div>
-        </section>
+        </section>}
 
         <div className="container participation">
           <section className="feature-row action-row beta" id="beta" aria-labelledby="beta-title">
@@ -150,24 +154,10 @@ export default function Home() {
             <svg className="thanks-symbol symbol-leaf" viewBox="0 0 48 48"><path fill="#54c889" d="M6 37C4 18 16 6 42 7c0 24-12 37-36 30Z" /><path d="M9 36 31 18" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" /></svg>
           </div>
         </section>
-        <section className="container partner" aria-labelledby="partner-title">
-          <Image src="/chainy/cryptita.png" alt="" width={210} height={62} />
-          <div>
-            <h2 id="partner-title">Meet Cryptita Plays</h2>
-            <p>Cryptita Plays is a nonprofit based in Cavite that brings Web3 education to young people with limited access to technology. Its Mini Library and Outreach Program helps coordinate Chainy’s school and community pilot.</p>
-            <div className="actions">
-              <a href="https://www.cryptitaplays.org/">Website</a>
-              <a href="https://www.linkedin.com/company/cryptitaplays/">LinkedIn</a>
-              <a href="https://www.facebook.com/cryptitaplays/">Facebook</a>
-            </div>
-          </div>
-        </section>
       </main>
 
-      <footer className="container site-footer">
-        <a href="#top">Chainy</a>
-        <p>Built by IT13 at the University of Perpetual Help System JONELTA.</p>
-      </footer>
+      <FooterIsland />
+      <SiteFooter />
     </div>
   );
 }

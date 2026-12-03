@@ -90,14 +90,65 @@ Public deployment is outside the current spec.
 
 - Recreated the checklist as a reusable SVG with a six-second pencil-writing loop and a still completed checklist for reduced motion.
 - Smoothed the pencil movement and mark drawing with synchronized easing.
+- Rebuilt the reading illustration as a transparent SVG with a gentle six-second sway for each figure. Reduced motion shows the resting pose.
 
-## Thank-you section
+## Footer prototype
 
+- Added three development-only footer compositions for review, using the supplied Kamiyon Studio logo and existing Chainy and Cryptita artwork.
+- The existing partner section and footer remain the default until a direction is selected.
+
+## Thank-you prototype
+
+- Added three development-only thank-you layouts with generated animal artwork and the existing description, pending a design choice.
+- Refined the prototype with five full-body animals, selective motion, a Chainy tagline, and store buttons that show “Soon!” on interaction.
 - Applied the chosen thank-you direction to the page with simplified lineless animal artwork and reduced-motion support.
 - Added store icons and varied the moving animals’ positions and rotations while keeping two characters still.
 - Added a GSAP hover fade for the non-clickable store badges, with an instant transition for reduced motion.
 - Added small decorative symbols around the animals, including still and moving details with reduced-motion support.
 
+## Reading symbols prototype
+
+- Restored the original still reading illustration and prepared three development-only floating symbol arrangements for review.
+
+- Revised the footer prototype with a newly generated island scene, the Chainy wordmark above the characters, partner-colored logo backgrounds, and an ocean footer with an accessible up-arrow link and rights notice.
+
+- Added a park backdrop behind the still readers in the reading scene.
+
+- Simplified the reading scene to a grassy sitting foreground and enlarged the floating symbols.
+
+- Updated the footer prototype with a simpler seated island illustration, gentle water and partner motion, floating clouds and stars, and a matching ocean footer. Reduced motion keeps these elements still.
+
+## World imagery prototype
+
+- Prepared three development-only world layouts using enhanced versions of supplied minigame references. Selection and production implementation are pending.
+
+
+- Refined the footer prototype with a new forward-facing illustration based on the Chainy sprite sheet, larger floating wordmark, and the supplied partner icons.
+
+- Updated the footer character illustration using the supplied official Chainy and Cryptita character sheets as references.
+
+- Restyled the footer island illustration in the rounded Giggle UI direction while retaining the characters and seated composition.
+
+- Replaced the floating footer partner icons with learning symbols and enlarged the Chainy wordmark.
+
+- Replaced footer emoji with generated Giggle UI book, bulb, star, and gem symbols.
+
 ## Page scrolling
 
 - Added GSAP easing for vertical wheel and trackpad scrolling, with native scrolling when reduced motion is enabled.
+
+## Footer links and policy drafts
+
+- Added sitemap links, partner websites, verified social destinations, and the public contact listed on the Chainy forms.
+- Drafted Privacy and Terms pages for the website, Android beta, and three participation forms.
+- Review the drafts before publication, especially retention, hosting data practices, and who can access form responses.
+- Made the links area more compact with icon-led navigation and icon-only social links.
+- Removed the About description and university credit from the footer.
+- Promoted the illustrated island and compact link area to the production homepage.
+
+## Thank-you SVG warning
+
+- Corrected the leaf icon's JSX stroke properties. Verified that React renders it without warnings and that the production homepage contains the same SVG markup.
+- Lint and the production build passed.
+
+- Revised the world prototype with landscape phone frames, a shared illustrative HUD, and flatter Giggle UI-inspired minigame art. Design selection and visual verification remain pending.
