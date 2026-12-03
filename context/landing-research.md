@@ -17,6 +17,30 @@ Each expert chooses Web3, Blockchain, or AI and reviews all 50 assessment questi
 The form asks about factual accuracy, wording, difficulty, alignment with the lesson, and whether each item has one best answer.
 Trying the Android build is optional for this role. [Expert Review of Assessment Questions](https://forms.gle/ZkNBuTKJkmGJHpCz5)
 
+The form's closing section offers optional acknowledgment in the research manuscript, Chainy's in-game credits, or both.
+Reviewers can supply their preferred credit name and suggest an avatar idea for in-game acknowledgment.
+Their acknowledgment choices do not affect the review.
+The form gives reviewers a contact for corrections or withdrawal. [Expert Review of Assessment Questions](https://forms.gle/ZkNBuTKJkmGJHpCz5)
+
+## Pilot pitch deck
+
+The nine-slide deck introduces the Web3 beta pilot for schools and communities.
+Page 7 describes coordinating hosted playtests with Cryptita Plays.
+Page 8 asks experts to check question concepts, answer keys, feedback, and wording, and invites educators to assess difficulty and classroom fit.
+Page 9 asks audiences to host a beta or connect the team with an educator or subject expert.
+The deck presents Blockchain and AI as illustrated previews under development. [Chainy Pilot pitch deck](https://canva.link/qpc85o93c965m0h)
+The homepage links to the deck's [public viewer](https://canva.link/g2z998jenakim4q).
+
+Cryptita Plays describes its work as Web3 education and social impact, with the Mini-Library Mission as a community outreach initiative.
+Its LinkedIn page identifies it as a nonprofit based in Trece Martires, Cavite, and describes its work with youth who have limited access to technology. [Cryptita Plays website](https://www.cryptitaplays.org/) · [LinkedIn](https://www.linkedin.com/company/cryptitaplays/)
+
+Its public link directory lists Facebook among its official channels.
+Facebook showed a sign-in or access block and the supplied .com domain could not be verified, so the site uses the accessible .org website for the partner link. [Official link directory](https://linktr.ee/cryptitaplays) · [Facebook](https://www.facebook.com/cryptitaplays/)
+
+The hosted playtest has a separate form for adult organizers.
+It collects a manually entered reply email, organizer and organization details, location, approximate group size, and availability.
+The responder page opened without authentication. [Host a Web3 beta playtest](https://docs.google.com/forms/d/e/1FAIpQLSd8xFWsu_6Z2zAMS-QAFnit0sVLN-Ut_nLKg1BivljfDuYQcA/viewform)
+
 ## Gameplay and artwork
 
 Chainy is an offline, single-player Android game designed for learners aged 12–17.

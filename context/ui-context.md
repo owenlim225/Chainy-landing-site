@@ -1,6 +1,6 @@
 # UI Context
 
-Use a light, playful visual style with generous spacing, rounded cards, and Chainy's own artwork.
+Use a light, playful visual style with generous spacing, illustrated rows, and Chainy's own artwork.
 The Explorer and Android beta action lead the hero.
 The header provides a direct link to the validator section.
 
@@ -12,7 +12,12 @@ The header provides a direct link to the validator section.
 | Dividers | --line | #dfe2ed |
 
 Use local Nunito for headings and body copy.
-Use the blue, warm yellow, and lilac world cards for Web3, Blockchain, and AI respectively.
+Use the gameplay capture for the playable Web3 row and warm yellow and lilac illustration surfaces for the Blockchain and AI previews.
 Use the generated Explorer and world icons in the Giggle UI style, the supplied Chainy branding, and an actual gameplay capture.
-The layout stacks on narrow screens and keeps both visitor paths available.
+Give each pilot explanation, world, and participation path its own row.
+Alternate artwork sides on wider screens and stack copy above artwork on narrow screens.
+Use understated text links for header navigation and indigo filled buttons for the primary action in each participation row.
+Place the Chainy wordmark directly on the light header and respect reduced motion for the Explorer entrance.
 Keep native links, visible keyboard focus, a skip link, and alternative text for informative artwork.
+Use an illustrated animal avatar as an example in the thank-you section and the supplied Cryptita Plays wordmark on the partner panel.
+The repository-local [Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md) contains the approved illustration guidance.

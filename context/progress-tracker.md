@@ -19,3 +19,40 @@ Public deployment is outside the current spec.
 - The beta action takes visitors straight to download and feedback instructions. The student form collects post-play feedback.
 - The existing forms and APK folder own participation and distribution.
 - GitHub issue #1 contains the published spec. The engineering skills use GitHub Issues and the five default triage labels. See [the setup notes](../docs/agents/issue-tracker.md).
+
+## Pilot outreach follow-up
+
+- Implemented the reading-to-practice story, the hosted Web3 pilot path, the Cryptita Plays partner section, and the in-game thank-you with an illustrative animal avatar.
+- Created and published the host intake from a separate copy of the expert form. Verified the host questions with an unauthenticated request.
+- Created a view-only Canva primer and linked it from the host section.
+- Canva showed the public link in its sharing panel. Independent navigation to the shortlink timed out during verification.
+- Passed lint and the production build. Checked keyboard activation, the three participant paths, image loading, and layout overflow at 320, 390, 820, and 1440 pixels.
+- Recorded the [follow-up spec](pilot-outreach-spec.md) and published it as [GitHub issue #2](https://github.com/owenlim225/Chainy-landing-site/issues/2).
+
+## Layout and contrast follow-up
+
+- Reviewed Chainy’s rendered layout and CTA colors against the Duolingo reference. See the [Impeccable critique](../.impeccable/critique/2026-12-03T03-31-58Z__app-page-tsx.md).
+- The requested direction is one content or participation item per row at every width, with more visible host and validator controls.
+- Published the approved [illustrated layout spec](illustrated-layout-spec.md) as [GitHub issue #3](https://github.com/owenlim225/Chainy-landing-site/issues/3).
+- Implemented eight illustrated rows, added the supplied book covers and four new Giggle UI illustrations, and installed the [local Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md).
+- Made the header wordmark more distinct and matched the filled Android beta treatment across the header navigation and primary row actions.
+- Verified the rendered homepage at 320, 390, 820, and 1440 pixels. The lowest measured fill, label, and focus contrast ratios were 5.93:1, 6.71:1, and 8.79:1 respectively.
+- Confirmed keyboard navigation, image loading, CSS motion and reduced motion, and the rendered action URLs. Lint, the production build, and Impeccable’s detector passed.
+
+## Reading section follow-up
+
+- Centered the reading explanation above a new illustration of Chainy and Cryptita reading and linked both book titles to the requested Cryptita Plays learning URL.
+- Removed the “From the page to play” heading.
+- Lint and production build passed, and the updated desktop preview showed the heading, links, and illustration.
+- The requested .com destination did not respond to an external verification attempt.
+- The generated illustration retains a soft glow around the figures after two correction attempts and remains a preview against the Giggle UI style requirements.
+
+## Header refinement
+
+- Removed the dark wordmark background and changed the header links to understated navigation.
+
+## Hero panorama follow-up
+
+- Replaced the hero illustration with a full-width island panorama featuring Chainy and Cryptita, fading into the reading section.
+
+- Added a subtle scroll-driven parallax effect to the panorama, with a still fallback for reduced motion and browsers without scroll-driven animations.
