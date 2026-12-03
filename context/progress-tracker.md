@@ -45,7 +45,8 @@ Public deployment is outside the current spec.
 - Removed the “From the page to play” heading.
 - Lint and production build passed, and the updated desktop preview showed the heading, links, and illustration.
 - The requested .com destination did not respond to an external verification attempt.
-- The generated illustration retains a soft glow around the figures after two correction attempts and remains a preview against the Giggle UI style requirements.
+- Replaced the initial illustration with the user-approved version showing a smaller Chainy and Cryptita holding open books with recognizable covers.
+- The approved illustration retains a soft glow around the figures.
 
 ## Header refinement
 
@@ -56,3 +57,18 @@ Public deployment is outside the current spec.
 - Replaced the hero illustration with a full-width island panorama featuring Chainy and Cryptita, fading into the reading section.
 
 - Added a subtle scroll-driven parallax effect to the panorama, with a still fallback for reduced motion and browsers without scroll-driven animations.
+
+## SVG hero prototype
+
+- Added a development-only comparison of three hero layouts using a hand-authored SVG island scene. The existing hero remains the default pending a design choice.
+
+- Replaced the SVG experiment in the development preview with a more detailed vector-style raster panorama for comparison.
+
+- Selected the immersive vector-style hero and placed its panorama behind the copy, with a fade into the reading section.
+
+- Made the header sticky and adjusted section anchor offsets so headings remain visible.
+
+## Beta illustration follow-up
+
+- Replaced the portrait beta phone with an animated landscape SVG showing the island and download symbol.
+- The animation respects the visitor’s reduced-motion setting.
