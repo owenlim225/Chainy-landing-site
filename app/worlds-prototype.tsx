@@ -12,6 +12,7 @@ const labels = ["A · Alternating rows", "B · Framed rows", "C · Centered rows
 export default function WorldsPrototype() {
   const [variant, setVariant] = useState(0);
   useEffect(() => {
+    if (process.env.NODE_ENV === "development") void import("./worlds-preview.css");
     const sync = () => setVariant(Math.max(0, ["A", "B", "C"].indexOf(new URLSearchParams(location.search).get("worlds") ?? "A")));
     sync(); addEventListener("popstate", sync); return () => removeEventListener("popstate", sync);
   }, []);
@@ -26,7 +27,7 @@ export default function WorldsPrototype() {
     };
     addEventListener("keydown", key); return () => removeEventListener("keydown", key);
   }, []);
-  return <section className="world-section" id="worlds" aria-labelledby="worlds-title"><div className="container">
+  return <section className="world-section" id="worlds" tabIndex={-1} aria-labelledby="worlds-title"><div className="container">
     <h2 id="worlds-title">Explore the worlds</h2>
     <div className={`worlds-prototype worlds-prototype-${variant}`}>
       {worlds.map((world, i) => <article className="worlds-prototype-item" key={world.name}>

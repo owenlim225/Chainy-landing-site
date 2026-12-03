@@ -136,6 +136,10 @@ Public deployment is outside the current spec.
 ## Page scrolling
 
 - Added GSAP easing for vertical wheel and trackpad scrolling, with native scrolling when reduced motion is enabled.
+- Added a 700 ms GSAP cubic ease-in for button-styled links to homepage sections.
+  These links keep their native jump when reduced motion is enabled or JavaScript is unavailable.
+- Passed lint and the production build.
+  Verified all five buttons in Edge and checked the rendered desktop and mobile layouts, focus, sticky-header offset, browser history, wheel interruption, and the keyboard skip link.
 
 ## Footer links and policy drafts
 
@@ -157,3 +161,21 @@ Public deployment is outside the current spec.
 
 - Removed 26 unreferenced public assets, including starter icons and superseded illustrations.
 - Verified production and development asset references, checked representative URLs on the development server, and passed lint and the production build.
+
+## Landing page review follow-up
+
+- Published the [implementation spec](landing-page-review-spec.md) as [GitHub issue #5](https://github.com/owenlim225/Chainy-landing-site/issues/5) with the `ready-for-agent` label.
+- The four phases cover beta and link fixes, motion and policy readiness, gameplay and page rhythm, and production optimization and polish.
+- Finalizing the Privacy and Terms drafts depends on project-owner confirmation of the outstanding policy facts.
+
+- Implemented the four phases on the integration branch in [PR #7](https://github.com/owenlim225/Chainy-landing-site/pull/7).
+- Verified the public Drive folder, all three forms, and the fallback book and partner destinations with read-only requests.
+  The Canva viewer timed out, so the host section includes the pilot summary and a direct form link.
+- In a cold-cache production Edge check at 390 × 844 CSS px, initial transfer dropped from about 2.73 MB to 544 KB.
+  The thank-you and footer sprites loaded during scrolling.
+- Preserved the 700 ms section transitions and the existing wheel behavior.
+  Browser wheel interruption passed in Edge, and physical trackpad testing remains unverified.
+- The Privacy and Terms routes use verified form disclosures and retain draft status while the outstanding policy facts are confirmed.
+- Final production checks passed at 320, 390, 820, and 1440 CSS px.
+  Verified 200% text at 320 and 390 px, keyboard focus and history, native navigation without JavaScript or with reduced motion, and touch targets.
+  Lint, the production build, the homepage smoke check, and the Impeccable detector passed.

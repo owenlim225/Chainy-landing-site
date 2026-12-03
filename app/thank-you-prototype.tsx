@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import "./thank-you-prototype.css";
 import { useEffect, useState, type ReactNode } from "react";
 
 // Throwaway prototype: compare three thank-you layouts on the homepage.
