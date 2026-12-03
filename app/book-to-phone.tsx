@@ -1,9 +1,12 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import { BetaPhoneArt } from "./beta-phone-art";
 
 const duration = "5s";
 const cubic = "0.65 0 0.35 1";
 const hold = "0 0 1 1";
-const playback = { dur: duration, repeatCount: "indefinite" } as const;
+const playback = { dur: duration, begin: "indefinite" };
 
 // Each pair uses the same path commands so the sides, spine, and corners
 // interpolate together. The end coordinates match the shared phone artwork.
@@ -45,8 +48,45 @@ const cards = [
 ];
 
 export function BookToPhone() {
+  const artwork = useRef<SVGSVGElement>(null);
+
+  useEffect(() => {
+    const svg = artwork.current;
+    if (!svg) return;
+
+    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const animations = svg.querySelectorAll<SVGAnimationElement>("animate, animateTransform");
+    const visiblePortion = 0.25;
+    let played = false;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry || entry.intersectionRatio < visiblePortion || preference.matches || played) return;
+
+      played = true;
+      observer.disconnect();
+      for (const animation of animations) animation.beginElement();
+    }, { threshold: visiblePortion });
+
+    const updatePlayback = () => {
+      if (preference.matches) {
+        observer.disconnect();
+        if (played) {
+          for (const animation of animations) animation.endElement();
+        }
+      } else if (!played) {
+        observer.observe(svg);
+      }
+    };
+
+    updatePlayback();
+    preference.addEventListener("change", updatePlayback);
+    return () => {
+      observer.disconnect();
+      preference.removeEventListener("change", updatePlayback);
+    };
+  }, []);
+
   return (
-    <svg viewBox="0 -22 360 284" aria-hidden="true" focusable="false">
+    <svg ref={artwork} viewBox="0 -22 360 284" aria-hidden="true" focusable="false">
       {cards.map(({ color, x, y, angle, entrance, landing, icon, marks }) => (
         <g key={color} opacity="0">
           <animateTransform attributeName="transform" type="translate" values={`${entrance};${entrance};${landing};${landing}`}

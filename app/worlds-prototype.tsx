@@ -12,6 +12,7 @@ const labels = ["A · Alternating rows", "B · Framed rows", "C · Centered rows
 export default function WorldsPrototype() {
   const [variant, setVariant] = useState(0);
   useEffect(() => {
+    if (process.env.NODE_ENV === "development") void import("./worlds-preview.css");
     const sync = () => setVariant(Math.max(0, ["A", "B", "C"].indexOf(new URLSearchParams(location.search).get("worlds") ?? "A")));
     sync(); addEventListener("popstate", sync); return () => removeEventListener("popstate", sync);
   }, []);

@@ -1,3 +1,4 @@
+:root { --footer-surface: #e6f7ff; --footer-ink: #163654; --footer-ocean: #12a6cb; }
 .footer-island { overflow: hidden; margin-top: 0; text-align: center; }
 .footer-island h2 { color: #438d00; }
 .footer-island p { margin: 12px auto 20px; }
@@ -38,7 +39,7 @@
   width: 85px;
   height: 26px;
   border-radius: 50px;
-  background: white;
+  background: var(--surface);
   opacity: .8;
   animation: footer-float 6s ease-in-out infinite;
 }
@@ -54,7 +55,16 @@
 .footer-island-symbol {
   width: clamp(44px, 5vw, 72px);
   aspect-ratio: 1;
-  background: url('/chainy/footer-symbols-giggle.png') 0 0 / 200% 200%;
+  content-visibility: auto;
+}
+.footer-island-symbol::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url('/chainy/footer-symbols.webp');
+  background-image: image-set(url('/chainy/footer-symbols.webp') 1x, url('/chainy/footer-symbols@2x.webp') 2x);
+  background-position: inherit;
+  background-size: 200% 200%;
 }
 .footer-island-symbol.symbol-book { left: 9%; top: 19%; transform: rotate(-12deg); }
 .footer-island-symbol.symbol-bulb { right: 9%; top: 19%; transform: rotate(10deg); animation-delay: -2s; background-position: 100% 0; }

@@ -1,0 +1,58 @@
+/* Development-only thank-you layout exploration. */
+.thanks-prototype { position: relative; overflow: hidden; color: #12345d; }
+.thanks-prototype-copy { position: relative; z-index: 1; text-align: center; }
+.thanks-prototype-copy p { max-width: 55ch; margin: 16px auto 0; }
+.thanks-prototype img { display: block; width: 100%; height: auto; }
+.thanks-variant-0 { background: #def3ff; min-height: 600px; display: grid; place-items: center; padding: 60px 24px; }
+.thanks-variant-0 .thanks-prototype-copy { max-width: 520px; }
+.thanks-variant-0 img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.thanks-variant-1 { background: #fff3cf; padding: 70px 24px 0; }
+.thanks-variant-1 .thanks-prototype-copy { max-width: 700px; margin: auto; }
+.thanks-variant-1 img { max-width: 1000px; margin: 24px auto 0; }
+.thanks-variant-2 { background: #e8e2fa; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 24px; padding: clamp(28px, 6vw, 80px); }
+.thanks-variant-2 .thanks-prototype-copy { text-align: left; }
+.thanks-variant-2 .thanks-prototype-copy p { margin-left: 0; }
+.thanks-variant-2 img { background: #d6f3ef; border-radius: 50%; }
+.thanks-prototype-switch { position: fixed; z-index: 20; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 16px; padding: 8px 12px; border-radius: 999px; color: white; background: #202841; box-shadow: 0 5px 20px #0003; white-space: nowrap; }
+.thanks-prototype-switch button { border: 0; border-radius: 50%; width: 36px; height: 36px; font-size: 20px; cursor: pointer; }
+@media (max-width: 700px) {
+  .thanks-variant-0 { min-height: 560px; }
+  .thanks-variant-0 img { object-fit: cover; opacity: .45; }
+  .thanks-variant-0 .thanks-prototype-copy { background: #def3ffeb; padding: 20px; border-radius: 20px; }
+  .thanks-variant-1 img { margin-top: 8px; }
+  .thanks-variant-2 { grid-template-columns: 1fr; }
+  .thanks-variant-2 .thanks-prototype-copy { text-align: center; }
+}
+
+/* Animal layers are separated within one transparent illustration. */
+.thanks-prototype { min-height: 760px; }
+.thanks-prototype .thanks-prototype-copy { max-width: 520px; }
+.thanks-prototype-copy .thanks-tagline { margin-top: 18px; color: #154b79; font-weight: 900; }
+.thanks-stores { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.thanks-stores button { position: relative; min-width: 140px; min-height: 54px; border: 1px solid #ccd7df; border-radius: 9px; background: white; color: #142d4c; cursor: pointer; }
+.store-normal { display: grid; line-height: 1.15; }
+.store-normal small { font-size: 10px; }
+.store-normal strong { font-size: 16px; }
+.store-soon { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; background: #454cc9; color: white; font-weight: 900; opacity: 0; }
+.thanks-stores button:hover .store-soon, .thanks-stores button:focus-visible .store-soon, .store-soon.is-visible { opacity: 1; }
+.thanks-animals { position: absolute; width: 100%; aspect-ratio: 1752 / 900; left: 0; top: 50%; transform: translateY(-50%); pointer-events: none; }
+.thanks-prototype .thanks-animal { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.thanks-animal.fox { clip-path: inset(0 75% 54% 0); animation: thanks-drift 5s ease-in-out infinite; }
+.thanks-animal.tarsier { clip-path: inset(0 0 53% 75%); }
+.thanks-animal.turtle { clip-path: inset(52% 75% 0 0); animation: thanks-drift 6s ease-in-out infinite reverse; }
+.thanks-animal.penguin { clip-path: inset(52% 38% 0 38%); transform: translateY(70px); }
+.thanks-animal.rabbit { clip-path: inset(48% 0 0 74%); animation: thanks-drift 4.5s ease-in-out infinite; }
+@keyframes thanks-drift { 0%, 100% { transform: translateX(-6px); } 50% { transform: translateX(6px); } }
+.thanks-variant-1, .thanks-variant-2 { display: grid; place-items: center; padding: 60px 24px; }
+.thanks-prototype-switch { bottom: 76px; }
+.thanks-variant-1 .thanks-prototype-copy, .thanks-variant-2 .thanks-prototype-copy { margin: auto; text-align: center; }
+.thanks-variant-2 .thanks-prototype-copy p { margin-left: auto; }
+@media (max-width: 700px) {
+  .thanks-prototype { min-height: 720px; align-content: start; padding-top: 45px; }
+  .thanks-animals { top: auto; bottom: 35px; transform: none; }
+  .thanks-animal.penguin { transform: none; }
+  .thanks-prototype .thanks-animal { object-fit: contain; opacity: 1; }
+  .thanks-variant-0 .thanks-prototype-copy { background: transparent; }
+  .thanks-prototype-copy { padding: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .thanks-animal.fox, .thanks-animal.turtle, .thanks-animal.rabbit { animation: none; } }

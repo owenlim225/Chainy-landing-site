@@ -1,0 +1,10 @@
+.reading-variant-1 .reading-symbol.bulb { left: 12%; top: 6%; }
+.reading-variant-1 .reading-symbol.coin { right: 13%; top: 4%; }
+.reading-variant-1 .reading-symbol.blocks { left: 27%; top: 13%; }
+.reading-variant-1 .reading-symbol.book { right: 29%; top: 12%; }
+.reading-variant-2 .reading-symbol.bulb { left: 3%; top: 32%; }
+.reading-variant-2 .reading-symbol.coin { right: 2%; top: 32%; }
+.reading-variant-2 .reading-symbol.blocks { left: 13%; top: 70%; }
+.reading-variant-2 .reading-symbol.book { right: 13%; top: 70%; }
+.reading-switch { position: fixed; z-index: 100; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 30px; background: #212f48; color: white; white-space: nowrap; font-size: 14px; }
+.reading-switch button { color: white; background: transparent; border: 0; font-size: 20px; cursor: pointer; }

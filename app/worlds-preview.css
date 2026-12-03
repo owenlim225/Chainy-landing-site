@@ -1,0 +1,34 @@
+/* Development-only world-section comparison. */
+.worlds-prototype-item { display: flex; align-items: center; gap: 3rem; padding: 2rem 0; }
+.worlds-prototype-copy { flex: 1; }
+.worlds-prototype-copy h3 { font-size: 2rem; }
+.worlds-prototype-item img { width: 50%; height: auto; border-radius: 1.5rem; }
+.worlds-prototype-0 .worlds-prototype-item:nth-child(odd) { flex-direction: row-reverse; }
+.worlds-prototype-1 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+.worlds-prototype-1 .worlds-prototype-item { display: flex; flex-direction: column-reverse; align-items: stretch; justify-content: flex-end; gap: 1rem; padding: 1rem; background: #f5f5ff; border-radius: 1.5rem; }
+.worlds-prototype-1 .worlds-prototype-item img { width: 100%; }
+.worlds-prototype-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.worlds-prototype-2 .worlds-prototype-item { flex-direction: column-reverse; align-items: stretch; background: #f5f5ff; padding: 1.5rem; border-radius: 1.5rem; gap: 1rem; }
+.worlds-prototype-2 .worlds-prototype-item:first-child { grid-column: span 2; flex-direction: row-reverse; }
+.worlds-prototype-2 .worlds-prototype-item img { width: 100%; }
+.worlds-prototype-2 .worlds-prototype-item:first-child img { width: 55%; }
+.worlds-prototype-switch { position: fixed; z-index: 100; bottom: 1rem; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 1rem; padding: .5rem 1rem; border-radius: 2rem; background: #212f48; color: white; white-space: nowrap; }
+.worlds-prototype-switch button { color: white; background: transparent; border: 0; font-size: 1.5rem; cursor: pointer; }
+@media (max-width: 700px) { .worlds-prototype-1, .worlds-prototype-2 { display: block; } .worlds-prototype-item, .worlds-prototype-0 .worlds-prototype-item:nth-child(odd), .worlds-prototype-2 .worlds-prototype-item:first-child { flex-direction: column-reverse; align-items: stretch; } .worlds-prototype-item img, .worlds-prototype-2 .worlds-prototype-item:first-child img { width: 100%; } .worlds-prototype-item { margin-bottom: 1rem; } }
+
+/* World phone prototype refinement */
+.worlds-prototype-1,.worlds-prototype-2 { display:block; }
+.worlds-prototype-1 .worlds-prototype-item { display:flex; flex-direction:row; align-items:center; gap:3rem; margin:1rem 0; padding:2rem; background:#f3f5ff; border-radius:2rem; }
+.worlds-prototype-2 .worlds-prototype-item,.worlds-prototype-2 .worlds-prototype-item:first-child { display:flex; flex-direction:column; align-items:center; text-align:center; gap:1.5rem; background:transparent; }
+.worlds-prototype-2 .worlds-prototype-copy { max-width:40rem; }
+.world-phone { flex:0 1 55%; width:100%; max-width:610px; padding:10px; border-radius:28px; background:#263a55; box-shadow:0 8px 0 #192a40; container-type:inline-size; }
+.world-phone-screen { position:relative; aspect-ratio:16/9; overflow:hidden; border-radius:20px; background:#dcefff; }
+.worlds-prototype .world-phone-screen > img { width:100%; height:100%; object-fit:contain; padding:18% 4% 2%; border-radius:0; }
+.world-hud { position:absolute; z-index:1; inset:3% 3% auto; display:flex; align-items:center; gap:2%; color:white; font-size:clamp(8px,2.2cqw,13px); line-height:1.15; }
+.world-hud-objective { width:34%; padding:2%; border-radius:7px; background:#3776c8; display:grid; gap:4px; }
+.world-hud-objective small { font-size:.8em; }
+.world-hud-progress { flex:1; text-align:center; background:#c8d8e4; border-radius:20px; color:#24436e; font-weight:800; }
+.world-hud-icons { display:flex; gap:3px; }
+.world-hud-icons span { display:grid; place-items:center; width:2em; height:2em; background:#53bde8; color:#fff3a8; border-radius:6px; font-weight:900; }
+.world-hud-timer { align-self:flex-start; font-weight:800; color:#24436e; }
+@media (max-width:700px) { .worlds-prototype-item,.worlds-prototype-0 .worlds-prototype-item:nth-child(odd),.worlds-prototype-1 .worlds-prototype-item { flex-direction:column; align-items:stretch; gap:1.5rem; } .worlds-prototype-1 .worlds-prototype-item { padding:1.25rem; } .world-phone { max-width:none; } }

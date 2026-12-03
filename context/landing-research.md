@@ -29,7 +29,8 @@ Page 7 describes coordinating hosted playtests with Cryptita Plays.
 Page 8 asks experts to check question concepts, answer keys, feedback, and wording, and invites educators to assess difficulty and classroom fit.
 Page 9 asks audiences to host a beta or connect the team with an educator or subject expert.
 The deck presents Blockchain and AI as illustrated previews under development. [Chainy Pilot pitch deck](https://canva.link/qpc85o93c965m0h)
-The homepage links to the deck's [public viewer](https://canva.link/g2z998jenakim4q).
+The earlier homepage used the deck's [public viewer](https://canva.link/g2z998jenakim4q).
+The [follow-up check](landing-page-review-link-check.md) documents why the updated homepage uses an on-page pilot summary and the request form.
 
 Cryptita Plays describes its work as Web3 education and social impact, with the Mini-Library Mission as a community outreach initiative.
 Its LinkedIn page identifies it as a nonprofit based in Trece Martires, Cavite, and describes its work with youth who have limited access to technology. [Cryptita Plays website](https://www.cryptitaplays.org/) · [LinkedIn](https://www.linkedin.com/company/cryptitaplays/)
