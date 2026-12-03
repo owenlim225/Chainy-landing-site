@@ -52,8 +52,8 @@ export function SiteFooter() {
           </section>
           <section className="footer-about">
             <h2>About us</h2>
-            <a href="https://www.kamiyonstudio.com/"><FooterIcon name="globe" />Kamiyon Studio</a>
-            <a href="https://cryptitaplays.com/"><FooterIcon name="globe" />Cryptita Plays</a>
+            <a href="https://kamiyonstudio.com/"><FooterIcon name="globe" />Kamiyon Studio</a>
+            <a href="https://www.cryptitaplays.org/"><FooterIcon name="globe" />Cryptita Plays</a>
           </section>
           <section className="footer-policy">
             <h2>Privacy &amp; terms</h2>
