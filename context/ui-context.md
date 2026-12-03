@@ -9,9 +9,17 @@ The header provides a direct link to the validator section, and the hero keeps o
 | Heading and primary text | --ink | #212f48 |
 | Body copy | --copy | #45536a |
 | Primary action | --accent | #454cc9 |
+| Hovered action or text link | --accent-hover | #373eaf |
+| Visible keyboard focus | --focus | #083f8e |
 | Dividers | --line | #dfe2ed |
+| Page and header surface | --surface | #fff |
+| Host invitation and Blockchain preview surface | --surface-warm | #fff2cf |
+| Validator invitation surface | --surface-lilac | #f4effa |
+| Footer surface | --footer-surface | #e6f7ff |
+| Footer text | --footer-ink | #163654 |
+| Shared ocean and footer transition | --footer-ocean | #12a6cb |
 
-Use local Nunito for headings and body copy.
+Serve the local variable Nunito font as WOFF2 for headings and body copy.
 Show the real Web3 gameplay capture early in the Reading-to-practice story.
 Give Web3 a playable beta action in the worlds section, with warm yellow and lilac illustrations for the Blockchain and AI previews.
 Use the generated Explorer and world icons in the Giggle UI style, the supplied Chainy branding, and an actual gameplay capture.
@@ -25,3 +33,8 @@ Keep the full-size illustrated island above the compact, icon-led footer.
 Use still poses with reduced motion enabled and provide an accessible on-page pause control for repeating decoration.
 Use shared semantic colors for text, actions, and interaction states while leaving illustration palettes with their artwork.
 The repository-local [Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md) contains the approved illustration guidance.
+
+Keep the hero panorama on the initial load.
+The reading, thank-you, and footer decorations use transparent WebP sprite sheets with density-specific variants.
+Each sprite has an explicitly sized container so it can load near the viewport without moving the surrounding content.
+Load comparison styles from the development preview that uses them.
