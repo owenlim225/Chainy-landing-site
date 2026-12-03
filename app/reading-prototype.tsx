@@ -8,6 +8,7 @@ export default function ReadingPrototype() {
   const [variant, setVariant] = useState(0);
   useEffect(() => {
     if (process.env.NODE_ENV === "production") return;
+    void import("./reading-preview.css");
     const sync = () => setVariant(Math.max(0, ["A", "B", "C"].indexOf(new URLSearchParams(location.search).get("reading") ?? "A")));
     sync();
     addEventListener("popstate", sync);

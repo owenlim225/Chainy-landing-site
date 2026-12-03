@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import "./footer-prototype.css";
 
 // Throwaway prototype: compare three footer compositions on the homepage.
 const labels = ["A · Island dip", "B · Floating partners", "C · Green stage"];
