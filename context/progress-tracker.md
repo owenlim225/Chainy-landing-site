@@ -90,3 +90,14 @@ Public deployment is outside the current spec.
 
 - Recreated the checklist as a reusable SVG with a six-second pencil-writing loop and a still completed checklist for reduced motion.
 - Smoothed the pencil movement and mark drawing with synchronized easing.
+
+## Thank-you section
+
+- Applied the chosen thank-you direction to the page with simplified lineless animal artwork and reduced-motion support.
+- Added store icons and varied the moving animals’ positions and rotations while keeping two characters still.
+- Added a GSAP hover fade for the non-clickable store badges, with an instant transition for reduced motion.
+- Added small decorative symbols around the animals, including still and moving details with reduced-motion support.
+
+## Page scrolling
+
+- Added GSAP easing for vertical wheel and trackpad scrolling, with native scrolling when reduced motion is enabled.

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { BetaPhoneArt } from "./beta-phone-art";
 import { BookToPhone } from "./book-to-phone";
+import { StoreSoon } from "./store-soon";
 
 const apk = "https://drive.google.com/drive/folders/1mlBSODqiGVck9tzz4bkKqnP7wGJxPH1Y?usp=sharing";
 const playtest = "https://forms.gle/sfaHHR5cVzp5dgtx9";
@@ -133,16 +134,20 @@ export default function Home() {
             </div>
           </section>
         </div>
-        <section className="container" aria-labelledby="thanks-title">
-          <div className="thank-you">
-            <div>
-              <h2 id="thanks-title">A thank-you from Chainy</h2>
-              <p>Selected expert validators and beta testers may be invited to appear in Chainy as a custom animal avatar. It’s our way of thanking you for helping improve the game.</p>
-            </div>
-            <figure>
-              <Image src="/chainy/thank-you-avatar.webp" width={512} height={512} sizes="192px" alt="A cartoon tarsier wearing a blue scarf and a star pin" />
-              <figcaption>Example animal avatar</figcaption>
-            </figure>
+        <section id="thanks" className="thanks-celebration" aria-labelledby="thanks-title">
+          <div className="thanks-celebration-copy">
+            <h2 id="thanks-title">A thank-you from Chainy</h2>
+            <p>Selected expert validators and beta testers may be invited to appear in Chainy as a custom animal avatar. It’s our way of thanking you for helping improve the game.</p>
+            <p className="thanks-celebration-tagline">Big ideas, little adventures, together.</p>
+            <StoreSoon />
+          </div>
+          <div className="thanks-friends" aria-hidden="true">
+            <span className="thanks-friend friend-fox" /><span className="thanks-friend friend-penguin" /><span className="thanks-friend friend-rabbit" /><span className="thanks-friend friend-turtle" /><span className="thanks-friend friend-panda" />
+            <svg className="thanks-symbol symbol-star" viewBox="0 0 48 48"><path fill="#ffc928" d="m24 3 6.5 13.3 14.7 2.1-10.6 10.3 2.5 14.6L24 36.4l-13.1 6.9 2.5-14.6L2.8 18.4l14.7-2.1z" /></svg>
+            <svg className="thanks-symbol symbol-heart" viewBox="0 0 48 48"><path fill="#f57891" d="M24 42 7 26C-3 16 11 2 24 15 37 2 51 16 41 26Z" /></svg>
+            <svg className="thanks-symbol symbol-note" viewBox="0 0 48 48"><path fill="#8f72e8" d="M23 7v23.3a8 8 0 1 1-5-7.4V12l20-5v18.3a8 8 0 1 1-5-7.4V5z" /></svg>
+            <svg className="thanks-symbol symbol-sparkle" viewBox="0 0 48 48"><path fill="#42b7ed" d="M24 2c2 13 5 18 20 22-15 4-18 9-20 22-3-13-6-18-20-22C18 20 21 15 24 2Z" /></svg>
+            <svg className="thanks-symbol symbol-leaf" viewBox="0 0 48 48"><path fill="#54c889" d="M6 37C4 18 16 6 42 7c0 24-12 37-36 30Z" /><path d="M9 36 31 18" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" /></svg>
           </div>
         </section>
         <section className="container partner" aria-labelledby="partner-title">

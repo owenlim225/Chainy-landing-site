@@ -213,3 +213,44 @@ h1 em { font-style: normal; color: var(--accent); }
 
 .practice-art svg { display: block; width: min(100%, 340px); height: auto; }
 @media (max-width: 700px) { .practice-art svg { width: min(90%, 300px); } }
+
+.thanks-celebration { position: relative; min-height: 760px; display: grid; place-items: center; overflow: hidden; background: #ddf2ff; padding: 64px 24px; }
+.thanks-celebration-copy { position: relative; z-index: 1; max-width: 520px; text-align: center; }
+.thanks-celebration-copy p { margin-top: 18px; }
+.thanks-celebration-copy .thanks-celebration-tagline { color: #174a78; font-weight: 900; }
+.thanks-store-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.thanks-store-badge { position: relative; display: flex; align-items: center; gap: 10px; min-width: 165px; min-height: 60px; padding: 9px 15px; border: 1px solid #d9dfe2; border-radius: 12px; background: #fff; box-shadow: 0 2px #d9dfe2; color: #484848; text-align: left; }
+.thanks-store-icon { width: 29px; height: 29px; flex: none; }
+.thanks-store-label { display: grid; line-height: 1.15; }
+.thanks-store-label small { font-size: 10px; }
+.thanks-store-label strong { font-size: 16px; }
+.thanks-store-soon { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; background: var(--accent); color: #fff; font-weight: 900; opacity: 0; }
+.thanks-friends { position: absolute; inset: 0; pointer-events: none; }
+.thanks-symbol { position: absolute; width: clamp(24px, 3vw, 40px); height: auto; }
+.symbol-star { left: 25%; top: 18%; animation: symbol-bob 5s ease-in-out infinite; }
+.symbol-heart { right: 8%; top: 38%; transform: rotate(15deg); }
+.symbol-note { left: 25%; bottom: 19%; animation: symbol-bob 6s ease-in-out infinite reverse; }
+.symbol-sparkle { right: 25%; bottom: 17%; }
+.symbol-leaf { left: 45%; top: 10%; animation: symbol-bob 7s ease-in-out infinite; }
+@keyframes symbol-bob { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-9px) rotate(8deg); } }
+.thanks-friend { position: absolute; display: block; width: clamp(130px, 16vw, 210px); aspect-ratio: 3 / 5; background: url('/chainy/thank-you-animals.png') no-repeat; background-size: 500% 100%; }
+.friend-fox { left: 4%; top: 0; background-size: 480% 100%; background-position: 0% 0; animation: fox-float 5s ease-in-out infinite; }
+.friend-penguin { left: 8%; bottom: 0; background-position: 26.5% 0; }
+.friend-rabbit { right: 5%; top: 0; background-position: 50% 0; animation: rabbit-float 6.5s ease-in-out infinite; }
+.friend-turtle { right: 8%; bottom: 0; background-position: 75% 0; }
+.friend-panda { left: calc(50% - 70px); bottom: 0; width: 140px; background-position: 100% 0; animation: panda-float 7s ease-in-out infinite; }
+@keyframes fox-float { 0%, 100% { transform: translate(-8px, 3px) rotate(-5deg); } 50% { transform: translate(10px, -10px) rotate(4deg); } }
+@keyframes rabbit-float { 0%, 100% { transform: translate(6px, -4px) rotate(5deg); } 50% { transform: translate(-10px, 10px) rotate(-5deg); } }
+@keyframes panda-float { 0%, 100% { transform: translate(0, 5px) rotate(-4deg); } 50% { transform: translate(10px, -7px) rotate(4deg); } }
+@media (max-width: 700px) {
+  .thanks-celebration { display: block; min-height: 0; padding: 54px 18px 30px; }
+  .thanks-celebration-copy { margin: auto; }
+  .thanks-friends { position: relative; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0; margin: 16px auto 0; }
+  .thanks-friend, .friend-panda { position: relative; inset: auto; width: min(30%, 130px); flex: 0 0 min(30%, 130px); }
+  .symbol-star { left: 4%; top: 10%; }
+  .symbol-heart { right: 5%; top: 10%; }
+  .symbol-note { left: 5%; bottom: 10%; }
+  .symbol-sparkle { right: 5%; bottom: 10%; }
+  .symbol-leaf { left: 47%; top: 45%; }
+}
+@media (prefers-reduced-motion: reduce) { .friend-fox, .friend-rabbit, .friend-panda, .thanks-symbol { animation: none; } }
