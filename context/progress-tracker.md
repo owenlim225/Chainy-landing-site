@@ -176,3 +176,6 @@ Public deployment is outside the current spec.
 - Preserved the 700 ms section transitions and the existing wheel behavior.
   Browser wheel interruption passed in Edge, and physical trackpad testing remains unverified.
 - The Privacy and Terms routes use verified form disclosures and retain draft status while the outstanding policy facts are confirmed.
+- Final production checks passed at 320, 390, 820, and 1440 CSS px.
+  Verified 200% text at 320 and 390 px, keyboard focus and history, native navigation without JavaScript or with reduced motion, and touch targets.
+  Lint, the production build, the homepage smoke check, and the Impeccable detector passed.
