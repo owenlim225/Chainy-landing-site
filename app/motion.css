@@ -25,6 +25,10 @@
   .motion-toggle:not([hidden]) { display: flex; }
 }
 
+@media (max-width: 700px) {
+  .motion-toggle { margin-bottom: 28px; }
+}
+
 /* Keep repeating scenes still until the visitor has a working pause button. */
 #top:not(:has(.motion-toggle[data-playing="true"])) :is(
   .beta-phone-float,
