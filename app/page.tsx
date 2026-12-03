@@ -145,7 +145,7 @@ export default function Home() {
               </div>
             </div>
             <div className="row-art">
-              <Image src="/chainy/review-art.png" alt="" width={512} height={512} sizes="(max-width: 700px) 66vw, 285px" />
+              <Image src="/chainy/validator-checklist.svg" alt="" width={512} height={512} sizes="(max-width: 700px) 66vw, 285px" />
             </div>
           </section>
         </div>

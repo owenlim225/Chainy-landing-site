@@ -72,3 +72,8 @@ Public deployment is outside the current spec.
 
 - Replaced the portrait beta phone with an animated landscape SVG showing the island and download symbol.
 - The animation respects the visitor’s reduced-motion setting.
+
+## Validator illustration follow-up
+
+- Recreated the checklist as a reusable SVG with a six-second pencil-writing loop and a still completed checklist for reduced motion.
+- Smoothed the pencil movement and mark drawing with synchronized easing.
