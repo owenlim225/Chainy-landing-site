@@ -270,3 +270,4 @@ Public deployment is outside the current spec.
 
 - Enlarged the four floating learning symbols in the closing island scene.
 - Replaced the colored closing heading text with the official header wordmark.
+- Enlarged the closing wordmark to align with the heading text and changed the heading to the site accent color.

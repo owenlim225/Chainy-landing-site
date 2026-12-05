@@ -1,7 +1,7 @@
 :root { --footer-surface: #e6f7ff; --footer-ink: #163654; --footer-ocean: #12a6cb; }
 .footer-island { overflow: hidden; margin-top: 0; text-align: center; }
-.footer-island h2 { color: #438d00; }
-.footer-chainy { display: inline-block; width: 2.8em; height: auto; vertical-align: middle; }
+.footer-island h2 { color: var(--accent); }
+.footer-chainy { display: inline-block; width: 3.5em; height: auto; vertical-align: middle; }
 .footer-island p { margin: 12px auto 20px; }
 .footer-island-scene {
   position: relative;
