@@ -269,3 +269,4 @@ Public deployment is outside the current spec.
 - Matched the closing heading’s Chainy lettering to the logo’s orange and blue palette.
 
 - Enlarged the four floating learning symbols in the closing island scene.
+- Replaced the colored closing heading text with the official header wordmark.

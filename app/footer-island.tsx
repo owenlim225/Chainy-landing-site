@@ -11,7 +11,7 @@ export function FooterIsland() {
         <span className="footer-island-spark spark-right" aria-hidden="true">✦</span>
         <Image className="footer-island-art" src="/chainy/footer-island-cryptita.png" alt="Chainy and Cryptita sit cross-legged on a grassy island and smile" width={1774} height={887} sizes="(max-width: 700px) 100vw, min(70vw, 1000px)" />
         <div className="footer-island-heading">
-          <h2 id="footer-island-title">Explore big ideas with <span className="footer-chainy">Ch<span>ai</span>ny</span></h2>
+          <h2 id="footer-island-title">Explore big ideas with <Image className="footer-chainy" src="/chainy/logo.png" alt="Chainy" width={162} height={54} /></h2>
           <p>Try a lesson, tackle a challenge, and see what you’ve learned.</p>
           <a className="button primary" href="#beta">Join the Android beta</a>
         </div>
