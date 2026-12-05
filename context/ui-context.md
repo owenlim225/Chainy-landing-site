@@ -13,25 +13,28 @@ The header provides a direct link to the validator section, and the hero keeps o
 | Visible keyboard focus | --focus | #083f8e |
 | Dividers | --line | #dfe2ed |
 | Page and header surface | --surface | #fff |
-| Host invitation and Blockchain preview surface | --surface-warm | #fff2cf |
+| Blockchain preview surface | --surface-warm | #fff2cf |
+| Host invitation surface | --surface-host | #f3d5df |
 | Validator invitation surface | --surface-lilac | #f4effa |
 | Footer surface | --footer-surface | #e6f7ff |
 | Footer text | --footer-ink | #163654 |
 | Shared ocean and footer transition | --footer-ocean | #12a6cb |
 
 Serve the local variable Nunito font as WOFF2 for headings and body copy.
-Show the real Web3 gameplay capture early in the Reading-to-practice story.
-Give Web3 a playable beta action in the worlds section, with warm yellow and lilac illustrations for the Blockchain and AI previews.
-Use the generated Explorer and world icons in the Giggle UI style, the supplied Chainy branding, and an actual gameplay capture.
+Use matching landscape phone frames and illustrated minigames for all three worlds.
+Keep release status and beta actions out of the worlds section.
+Use the generated Explorer and world illustrations in the Giggle UI style and the supplied Chainy branding.
 Give each pilot explanation, world, and participation path its own row.
 Alternate artwork sides on wider screens and stack copy above artwork on narrow screens.
 Use understated text links for header navigation and raised indigo buttons with a hard shadow for primary actions.
+Keep the sticky header above page content and preview controls. Keep the keyboard skip link within the header layer.
 Place the Chainy wordmark directly on the light header and respect reduced motion for the Explorer entrance.
 Keep native links, visible keyboard focus, a skip link, and alternative text for informative artwork.
 Use illustrated animal avatars in the thank-you section.
 Keep the full-size illustrated island above the footer.
 Show small social icons inline beside each partner name and provide a floating back-to-top arrow after scrolling.
-Use still poses with reduced motion enabled and provide an accessible on-page pause control for repeating decoration.
+Play decorative motion once when its illustration enters view, then return it to a still pose within five seconds.
+Use still poses with reduced motion enabled.
 Use shared semantic colors for text, actions, and interaction states while leaving illustration palettes with their artwork.
 The repository-local [Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md) contains the approved illustration guidance.
 

@@ -29,6 +29,7 @@ export function SiteHeader() {
 
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}${open ? " menu-open" : ""}`}>
+      <a className="skip-link" href="#main">Skip to content</a>
       <div className="container header-inner">
         <a className="brand" href="#top" onClick={() => setOpen(false)}>
           <Image src="/chainy/logo.png" alt="Chainy" width={162} height={54} loading="eager" />

@@ -210,3 +210,62 @@ Public deployment is outside the current spec.
 
 - Implemented the [footer and button spec](footer-button-refinement-spec.md) with unboxed inline social links, a floating back-to-top arrow, and hard shadows on primary buttons.
 - Checked inline icons at phone and desktop widths and verified that keyboard activation returns focus to the top.
+
+## Hero messaging and responsive spacing
+
+- Updated the hero to present Chainy as a way to keep learning after the books through lessons, minigames, and instant feedback.
+- Clarified offline play after installation, online downloads and updates, and QR collection of in-game results at hosted playtests.
+- Removed the mobile spacing override that placed the hero headline inside the sticky header area.
+- Verified the rendered hero in Edge from 320 to 1440 pixels, including the spacing breakpoints, and confirmed keyboard activation of the beta link.
+- Lint, the production build, and the homepage smoke check passed.
+
+## Host section color
+
+- Switched the host invitation background from warm cream to soft blue so the school’s cream walls stand out.
+
+## Reading-to-practice story and host color
+
+- Replaced the recovery phrase scenario with an explanation of how Chainy builds on the books through guided lessons, minigames, challenges, and quizzes with feedback.
+- Changed the host invitation background to dusty pink so both the blue roof and cream walls stand out.
+- Inspected both sections at 390 and 1440 pixels and verified the homepage smoke check.
+
+## Problem and solution story
+
+- Published the [two-section story spec](problem-solution-story-spec.md) as [GitHub issue #10](https://github.com/owenlim225/Chainy-landing-site/issues/10) with the `ready-for-agent` label.
+- The spec covers the learning gap after the books, the introduction to Chainy, both existing animations, and the Web3 gameplay capture.
+- Implemented “What comes after the books?” with the reading characters and floating symbols, followed by “Meet Chainy” with the restored book-to-phone animation.
+- Moved the real gameplay capture into the Web3 world row.
+- Verified both sections at phone and desktop widths, keyboard navigation to Story and Worlds, the pause control, and reduced motion.
+- Lint, the production build, and the homepage smoke check passed.
+
+## Concise homepage copy
+
+- Shortened the hero, story, and participation descriptions and kept the Android beta as the hero’s only action.
+- Removed the schools and community groups link from the hero and moved the pause control beside the reading illustration.
+- Verified the hero and pause control at 390 and 1440 pixels. Lint, the production build, and the homepage smoke check passed.
+- Restored the link from “Code Like a Cook” to the Cryptita Plays learning page.
+- Refined the homepage descriptions for clearer wording and instructions while keeping the existing layout and approximate copy length.
+
+## Full-game introduction and world illustrations
+
+- Removed beta and installation details from “Meet Chainy” so it introduces the full game.
+- Restored the illustrated Web3 phone and used the same format for all three worlds without status labels or beta actions.
+
+## Beta instructions and automatic motion
+
+- Simplified the Android beta steps and kept the student feedback link.
+- Removed the pause control and increased decorative movement. Animations play once on entry to view and respect reduced motion.
+- Verified the motion and feedback link on phone and desktop. Lint, the production build, and the homepage smoke check passed.
+
+## Participation copy
+
+- Made the copy next to the homepage buttons more action-oriented and removed the host form’s field checklist from the landing page.
+- Raised the sticky header above the footer and preview controls and kept the focused skip link visible within it.
+
+## Footer character reference update
+
+- Regenerated the seated Cryptita character from the supplied character sheet and put the revised transparent island illustration in the homepage footer.
+
+- Matched the closing heading’s Chainy lettering to the logo’s orange and blue palette.
+
+- Enlarged the four floating learning symbols in the closing island scene.

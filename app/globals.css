@@ -17,6 +17,7 @@
   --line: #dfe2ed;
   --surface: #fff;
   --surface-warm: #fff2cf;
+  --surface-host: #f3d5df;
   --surface-lilac: #f4effa;
   --row-gap: clamp(24px, 7vw, 96px);
   --row-space: clamp(40px, 6vw, 76px);
@@ -38,7 +39,7 @@ p { color: var(--copy); }
 .skip-link { position: absolute; left: 12px; top: -110px; z-index: 4; padding: 10px; background: var(--surface); }
 .skip-link:focus { top: 8px; }
 
-.site-header { position: sticky; top: 0; z-index: 3; background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 110; background: var(--surface); border-bottom: 1px solid var(--line); }
 .header-inner, nav, .actions { display: flex; align-items: center; }
 .header-inner { min-height: 88px; justify-content: space-between; gap: 18px; padding-block: 12px; }
 .brand { display: inline-block; flex-shrink: 0; }
@@ -126,7 +127,7 @@ h1 em { font-style: normal; color: var(--accent); }
   background: #f1f6ff;
 }
 .action-row + .action-row { border-top: 0; }
-.action-row.host { background: var(--surface-warm); }
+.action-row.host { background: var(--surface-host); }
 .row-art img.school-art { width: min(100%, 420px); }
 .action-row.validators { background: var(--surface-lilac); }
 .row-copy > .action-note { font-size: .9rem; }
@@ -182,10 +183,10 @@ h1 em { font-style: normal; color: var(--accent); }
 
 /* A landscape game screen and download badge for the Android beta. */
 .beta-phone { display: block; width: min(100%, 340px); height: auto; overflow: visible; }
-.beta-phone-float { animation: beta-phone-float 4s ease-in-out infinite; transform-origin: center; }
-.beta-download-badge { animation: beta-badge-bob 4s ease-in-out infinite; transform-origin: 290px 193px; }
-@keyframes beta-phone-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-@keyframes beta-badge-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.beta-phone-float { animation: beta-phone-float 4s ease-in-out; transform-origin: center; }
+.beta-download-badge { animation: beta-badge-bob 4s ease-in-out; transform-origin: 290px 193px; }
+@keyframes beta-phone-float { 50% { transform: translateY(-13px); } }
+@keyframes beta-badge-bob { 50% { transform: translateY(-8px); } }
 @media (max-width: 700px) { .beta-phone { width: min(90%, 300px); } }
 @media (prefers-reduced-motion: reduce) { .beta-phone-float, .beta-download-badge { animation: none; } }
 
@@ -197,7 +198,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .reading-scene::before { content: ""; position: absolute; left: 5%; right: 5%; bottom: 5%; height: 12%; border-radius: 50%; background: #b9e582; }
 .reading-scene > img { position: relative; z-index: 1; width: 84%; margin-inline: auto; }
 .reading-symbols { position: absolute; z-index: 2; inset: 0; pointer-events: none; }
-.reading-symbol { position: absolute; display: block; width: 19%; aspect-ratio: 1; animation: reading-float 5s ease-in-out infinite; }
+.reading-symbol { position: absolute; display: block; width: 19%; aspect-ratio: 1; animation: reading-float 4s ease-in-out; }
 .reading-symbol::before {
   content: "";
   position: absolute;
@@ -208,10 +209,10 @@ h1 em { font-style: normal; color: var(--accent); }
   background-size: 200% 200%;
 }
 .reading-symbol.bulb { background-position: 0 0; left: 0; top: 8%; }
-.reading-symbol.coin { background-position: 100% 0; right: 0; top: 8%; animation-delay: -1.5s; }
-.reading-symbol.blocks { background-position: 0 100%; left: 0; top: 56%; animation-delay: -2.5s; }
-.reading-symbol.book { background-position: 100% 100%; right: 0; top: 56%; animation-delay: -3.5s; }
-@keyframes reading-float { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-9px) rotate(4deg); } }
+.reading-symbol.coin { background-position: 100% 0; right: 0; top: 8%; animation-delay: .2s; }
+.reading-symbol.blocks { background-position: 0 100%; left: 0; top: 56%; animation-delay: .4s; }
+.reading-symbol.book { background-position: 100% 100%; right: 0; top: 56%; animation-delay: .6s; }
+@keyframes reading-float { 50% { transform: translateY(-16px) rotate(8deg); } }
 @media (prefers-reduced-motion: reduce) { .reading-symbol { animation: none; } }
 
 .thanks-celebration { position: relative; min-height: 760px; display: grid; place-items: center; overflow: hidden; background: #ddf2ff; padding: 64px 24px; }
@@ -219,12 +220,12 @@ h1 em { font-style: normal; color: var(--accent); }
 .thanks-celebration-copy p { margin-top: 18px; }
 .thanks-friends { position: absolute; inset: 0; pointer-events: none; }
 .thanks-symbol { position: absolute; width: clamp(24px, 3vw, 40px); height: auto; }
-.thanks-symbol.symbol-star { left: 25%; top: 18%; animation: symbol-bob 5s ease-in-out infinite; }
+.thanks-symbol.symbol-star { left: 25%; top: 18%; animation: symbol-bob 4s ease-in-out; }
 .thanks-symbol.symbol-heart { right: 8%; top: 38%; transform: rotate(15deg); }
-.thanks-symbol.symbol-note { left: 25%; bottom: 19%; animation: symbol-bob 6s ease-in-out infinite reverse; }
+.thanks-symbol.symbol-note { left: 25%; bottom: 19%; animation: symbol-bob 4s .3s ease-in-out; }
 .thanks-symbol.symbol-sparkle { right: 25%; bottom: 17%; }
-.thanks-symbol.symbol-leaf { left: 45%; top: 10%; animation: symbol-bob 7s ease-in-out infinite; }
-@keyframes symbol-bob { 0%, 100% { transform: translateY(0) rotate(-8deg); } 50% { transform: translateY(-9px) rotate(8deg); } }
+.thanks-symbol.symbol-leaf { left: 45%; top: 10%; animation: symbol-bob 4s .6s ease-in-out; }
+@keyframes symbol-bob { 50% { transform: translateY(-16px) rotate(12deg); } }
 .thanks-friend { position: absolute; display: block; width: clamp(130px, 16vw, 210px); aspect-ratio: 3 / 5; background-size: 500% 100%; }
 /* Defer sprite backgrounds without changing the visible decoration's layout. */
 .reading-symbol, .thanks-friend { content-visibility: auto; }
@@ -241,14 +242,14 @@ h1 em { font-style: normal; color: var(--accent); }
 @media (min-width: 1000px) {
   .thanks-friend::before { background-image: url('/chainy/thank-you-animals@2x.webp'); }
 }
-.friend-fox { left: 4%; top: 0; background-size: 480% 100%; background-position: 0% 0; animation: fox-float 5s ease-in-out infinite; }
+.friend-fox { left: 4%; top: 0; background-size: 480% 100%; background-position: 0% 0; animation: fox-float 4s ease-in-out; }
 .friend-penguin { left: 8%; bottom: 0; background-position: 26.5% 0; }
-.friend-rabbit { right: 5%; top: 0; background-position: 50% 0; animation: rabbit-float 6.5s ease-in-out infinite; }
+.friend-rabbit { right: 5%; top: 0; background-position: 50% 0; animation: rabbit-float 4s .3s ease-in-out; }
 .friend-turtle { right: 8%; bottom: 0; background-position: 75% 0; }
-.friend-panda { left: calc(50% - 70px); bottom: 0; width: 140px; background-position: 100% 0; animation: panda-float 7s ease-in-out infinite; }
-@keyframes fox-float { 0%, 100% { transform: translate(-8px, 3px) rotate(-5deg); } 50% { transform: translate(10px, -10px) rotate(4deg); } }
-@keyframes rabbit-float { 0%, 100% { transform: translate(6px, -4px) rotate(5deg); } 50% { transform: translate(-10px, 10px) rotate(-5deg); } }
-@keyframes panda-float { 0%, 100% { transform: translate(0, 5px) rotate(-4deg); } 50% { transform: translate(10px, -7px) rotate(4deg); } }
+.friend-panda { left: calc(50% - 70px); bottom: 0; width: 140px; background-position: 100% 0; animation: panda-float 4s .6s ease-in-out; }
+@keyframes fox-float { 50% { transform: translate(13px, -18px) rotate(7deg); } }
+@keyframes rabbit-float { 50% { transform: translate(-13px, 16px) rotate(-8deg); } }
+@keyframes panda-float { 50% { transform: translate(12px, -14px) rotate(7deg); } }
 @media (max-width: 700px) {
   .thanks-celebration { display: block; min-height: 0; padding: 54px 18px 30px; }
   .thanks-celebration-copy { margin: auto; }

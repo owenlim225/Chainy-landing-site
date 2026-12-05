@@ -1,6 +1,8 @@
 :root { --footer-surface: #e6f7ff; --footer-ink: #163654; --footer-ocean: #12a6cb; }
 .footer-island { overflow: hidden; margin-top: 0; text-align: center; }
 .footer-island h2 { color: #438d00; }
+.footer-chainy { color: #d77900; }
+.footer-chainy span { color: #007e9e; }
 .footer-island p { margin: 12px auto 20px; }
 .footer-island-scene {
   position: relative;
@@ -28,11 +30,11 @@
   border-radius: 50%;
   background: #80e2ed;
   opacity: .36;
-  animation: footer-water-drift 6s ease-in-out infinite alternate;
+  animation: footer-water-drift 4s ease-in-out;
 }
 .footer-island-water span:nth-child(1) { top: 14%; }
-.footer-island-water span:nth-child(2) { top: 50%; left: -25%; animation-delay: -2s; opacity: .22; }
-.footer-island-water span:nth-child(3) { top: 85%; animation-delay: -4s; opacity: .18; }
+.footer-island-water span:nth-child(2) { top: 50%; left: -25%; animation-delay: .2s; opacity: .22; }
+.footer-island-water span:nth-child(3) { top: 85%; animation-delay: .4s; opacity: .18; }
 .footer-island-cloud {
   position: absolute;
   z-index: 1;
@@ -41,19 +43,19 @@
   border-radius: 50px;
   background: var(--surface);
   opacity: .8;
-  animation: footer-float 6s ease-in-out infinite;
+  animation: footer-float 4s ease-in-out;
 }
 .footer-island-cloud::before, .footer-island-cloud::after { content: ""; position: absolute; bottom: 0; background: inherit; border-radius: 50%; }
 .footer-island-cloud::before { width: 38px; height: 38px; left: 14px; }
 .footer-island-cloud::after { width: 30px; height: 30px; right: 10px; }
 .footer-island-cloud.cloud-left { top: 38%; left: 9%; }
-.footer-island-cloud.cloud-right { top: 37%; right: 9%; animation-delay: -3s; }
-.footer-island-spark, .footer-island-symbol { position: absolute; z-index: 2; animation: footer-float 5s ease-in-out infinite; }
+.footer-island-cloud.cloud-right { top: 37%; right: 9%; animation-delay: .6s; }
+.footer-island-spark, .footer-island-symbol { position: absolute; z-index: 2; animation: footer-float 4s ease-in-out; }
 .footer-island-spark { color: #ffcf38; font-size: clamp(22px, 3vw, 40px); }
 .footer-island-spark.spark-left { left: 25%; top: 18%; }
-.footer-island-spark.spark-right { right: 25%; top: 16%; animation-delay: -2s; }
+.footer-island-spark.spark-right { right: 25%; top: 16%; animation-delay: .4s; }
 .footer-island-symbol {
-  width: clamp(44px, 5vw, 72px);
+  width: clamp(55px, 6.25vw, 90px);
   aspect-ratio: 1;
   content-visibility: auto;
 }
@@ -67,12 +69,12 @@
   background-size: 200% 200%;
 }
 .footer-island-symbol.symbol-book { left: 9%; top: 19%; transform: rotate(-12deg); }
-.footer-island-symbol.symbol-bulb { right: 9%; top: 19%; transform: rotate(10deg); animation-delay: -2s; background-position: 100% 0; }
-.footer-island-symbol.symbol-star { left: 24%; top: 39%; animation-delay: -1s; background-position: 0 100%; }
-.footer-island-symbol.symbol-gem { right: 24%; top: 38%; animation-delay: -3s; background-position: 100% 100%; }
+.footer-island-symbol.symbol-bulb { right: 9%; top: 19%; transform: rotate(10deg); animation-delay: .4s; background-position: 100% 0; }
+.footer-island-symbol.symbol-star { left: 24%; top: 39%; animation-delay: .2s; background-position: 0 100%; }
+.footer-island-symbol.symbol-gem { right: 24%; top: 38%; animation-delay: .6s; background-position: 100% 100%; }
 
-@keyframes footer-float { 50% { translate: 0 -10px; } }
-@keyframes footer-water-drift { from { transform: translateX(-2%); } to { transform: translateX(2%); } }
+@keyframes footer-float { 50% { translate: 0 -17px; } }
+@keyframes footer-water-drift { 50% { transform: translateX(5%); } }
 @media (max-width: 700px) {
   .footer-island-scene { aspect-ratio: auto; min-height: 550px; margin-top: 0; }
   .footer-island-art { width: 100%; bottom: 7%; }

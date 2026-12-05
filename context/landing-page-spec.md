@@ -9,18 +9,18 @@ Educators and subject professionals need a direct route to the assessment review
 
 ## Solution
 
-Create a single mobile-friendly landing page that introduces Chainy through its Explorer, a gameplay image, and the three worlds.
+Create a single mobile-friendly landing page that introduces Chainy through its Explorer and illustrations of the three worlds.
 Give the Android beta the most prominent action and make expert review accessible from the header.
 
 ## User Stories
 
-1. As a first-time visitor, I want to see the Explorer and a real gameplay scene so I can recognize what I will play.
+1. As a first-time visitor, I want to see the Explorer and an illustration for each world so I can picture what I will learn.
 2. As a learner, I want to know the game runs offline on Android so I can decide whether to try it.
 3. As a curious player, I want to see what Web3, Blockchain, and AI cover so I can picture the game.
 4. As a beta tester, I want to know which world to try so my feedback is relevant.
 5. As an Android player, I want access to the shared APK folder so I can get the available build.
 6. As a returning tester, I want a clearly named feedback link so I can report my experience after playing.
-7. As a student, I want to know which languages the feedback form accepts so I can respond comfortably.
+7. As a student, I want a direct link to the feedback form so I can send my comments after playing.
 8. As an educator, I want a validator link in the header so I can jump to the review invitation.
 9. As a subject professional, I want to know the scope and criteria before I open the form so I can decide whether to participate.
 10. As an expert, I want to start the assessment review directly so I can choose the subject I know best.
@@ -30,9 +30,16 @@ Give the Android beta the most prominent action and make expert review accessibl
 ## Implementation Decisions
 
 - Use a single responsive page with native links and the supplied Chainy wordmark and app icon.
+- Lead the hero with one short description of Chainy as the next step after the books and one action to join the Android beta.
+- Play decorative animations automatically on entry to view, with a still pose for reduced motion.
+- Use the story section to explain why learners need a way to practice after reading and how Chainy provides guided lessons, minigames, challenges, and quizzes with feedback.
+- Keep the hero heading clear of the sticky header at phone widths.
+- Explain that the installed beta plays offline and that downloads and updates need internet access.
+- Explain that hosted playtest facilitators can collect in-game results by scanning a QR code from each learner’s device.
 - Animate button-styled links to homepage sections with a 700 ms GSAP cubic ease-in.
   Use native anchor navigation when reduced motion is enabled.
-- Use the approved Giggle UI direction for original illustrations and an actual Chainy gameplay capture for the preview.
+- Introduce the full game in “Meet Chainy” and keep installation instructions in the Android beta section.
+- Give each world the same illustrated phone layout without status labels or beta actions.
 - Present Web3 as the focus of this student playtest and all three worlds as subjects available for expert review.
 - Route the primary action to beta instructions containing the APK folder and student feedback form.
 - Explain that expert review covers 50 questions in one subject and link to the existing review form.

@@ -4,24 +4,23 @@
   scroll-margin-top: max(112px, calc(4.5rem + 40px));
 }
 
+.homepage .hero h1 {
+  max-width: 20ch;
+  margin-inline: auto;
+  font-size: clamp(2.4rem, 6.4vw, 5.6rem);
+}
+
+.homepage .hero .intro {
+  max-width: 48ch;
+}
+
 .homepage .pilot-story,
-.homepage .reading-choice {
+.homepage .reading-to-practice {
   padding-block: clamp(28px, 4vw, 56px);
 }
 
-.homepage .reading-choice h2 {
+.homepage .reading-to-practice h2 {
   color: var(--accent);
-}
-
-.homepage .screenshot-art {
-  margin: 0;
-}
-
-.homepage .screenshot-art figcaption {
-  margin-top: 8px;
-  color: var(--copy);
-  font-size: .9rem;
-  text-align: center;
 }
 
 .homepage .reading-art .reading-scene,
@@ -45,11 +44,6 @@
   margin-top: 20px;
   padding-top: 16px;
   border-top: 1px solid var(--line);
-}
-
-.homepage .beta-feedback p {
-  margin-top: 6px;
-  font-size: .9rem;
 }
 
 .homepage .world-preview {
@@ -76,10 +70,6 @@
   .homepage .hero {
     min-height: 0;
     padding-bottom: clamp(225px, 48vw, 310px);
-  }
-
-  .homepage .hero-copy {
-    padding-top: clamp(28px, 7vw, 42px);
   }
 
   .homepage .hero .button {
