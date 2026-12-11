@@ -128,7 +128,8 @@ h1 em { font-style: normal; color: var(--accent); }
 }
 .action-row + .action-row { border-top: 0; }
 .action-row.host { background: var(--surface-host); }
-.row-art img.school-art { width: min(100%, 420px); }
+.row-art .school-art { width: min(100%, 420px); height: auto; }
+.row-art .checklist-art { width: min(100%, 285px); height: auto; }
 .action-row.validators { background: var(--surface-lilac); }
 .row-copy > .action-note { font-size: .9rem; }
 
@@ -144,7 +145,8 @@ h1 em { font-style: normal; color: var(--accent); }
   .world-art { min-height: 176px; }
   .world-art img { width: min(50%, 156px); }
   .action-row .row-art img { width: min(68%, 220px); }
-  .action-row .row-art img.school-art { width: min(100%, 340px); }
+  .action-row .row-art .school-art { width: min(100%, 340px); }
+  .action-row .row-art .checklist-art { width: min(68%, 220px); }
 }
 
 @media (max-width: 520px) {
@@ -220,12 +222,13 @@ h1 em { font-style: normal; color: var(--accent); }
 .thanks-celebration-copy p { margin-top: 18px; }
 .thanks-friends { position: absolute; inset: 0; pointer-events: none; }
 .thanks-symbol { position: absolute; width: clamp(24px, 3vw, 40px); height: auto; }
-.thanks-symbol.symbol-star { left: 25%; top: 18%; animation: symbol-bob 4s ease-in-out; }
-.thanks-symbol.symbol-heart { right: 8%; top: 38%; transform: rotate(15deg); }
-.thanks-symbol.symbol-note { left: 25%; bottom: 19%; animation: symbol-bob 4s .3s ease-in-out; }
-.thanks-symbol.symbol-sparkle { right: 25%; bottom: 17%; }
-.thanks-symbol.symbol-leaf { left: 45%; top: 10%; animation: symbol-bob 4s .6s ease-in-out; }
+.thanks-symbol.symbol-star { left: 25%; top: 18%; animation: symbol-bob 4s ease-in-out infinite; }
+.thanks-symbol.symbol-heart { right: 8%; top: 38%; transform: rotate(15deg); animation: thanks-bob 4s .2s ease-in-out infinite; }
+.thanks-symbol.symbol-note { left: 25%; bottom: 19%; animation: symbol-bob 4s .3s ease-in-out infinite; }
+.thanks-symbol.symbol-sparkle { right: 25%; bottom: 17%; animation: thanks-bob 4s .4s ease-in-out infinite; }
+.thanks-symbol.symbol-leaf { left: 45%; top: 10%; animation: symbol-bob 4s .6s ease-in-out infinite; }
 @keyframes symbol-bob { 50% { transform: translateY(-16px) rotate(12deg); } }
+@keyframes thanks-bob { 50% { translate: 0 -12px; } }
 .thanks-friend { position: absolute; display: block; width: clamp(130px, 16vw, 210px); aspect-ratio: 3 / 5; background-size: 500% 100%; }
 /* Defer sprite backgrounds without changing the visible decoration's layout. */
 .reading-symbol, .thanks-friend { content-visibility: auto; }
@@ -242,11 +245,11 @@ h1 em { font-style: normal; color: var(--accent); }
 @media (min-width: 1000px) {
   .thanks-friend::before { background-image: url('/chainy/thank-you-animals@2x.webp'); }
 }
-.friend-fox { left: 4%; top: 0; background-size: 480% 100%; background-position: 0% 0; animation: fox-float 4s ease-in-out; }
-.friend-penguin { left: 8%; bottom: 0; background-position: 26.5% 0; }
-.friend-rabbit { right: 5%; top: 0; background-position: 50% 0; animation: rabbit-float 4s .3s ease-in-out; }
-.friend-turtle { right: 8%; bottom: 0; background-position: 75% 0; }
-.friend-panda { left: calc(50% - 70px); bottom: 0; width: 140px; background-position: 100% 0; animation: panda-float 4s .6s ease-in-out; }
+.friend-fox { left: 4%; top: 0; background-size: 480% 100%; background-position: 0% 0; animation: fox-float 4s ease-in-out infinite; }
+.friend-penguin { left: 8%; bottom: 0; background-position: 26.5% 0; animation: thanks-bob 4s .2s ease-in-out infinite; }
+.friend-rabbit { right: 5%; top: 0; background-position: 50% 0; animation: rabbit-float 4s .3s ease-in-out infinite; }
+.friend-turtle { right: 8%; bottom: 0; background-position: 75% 0; animation: thanks-bob 4s .4s ease-in-out infinite; }
+.friend-panda { left: calc(50% - 70px); bottom: 0; width: 140px; background-position: 100% 0; animation: panda-float 4s .6s ease-in-out infinite; }
 @keyframes fox-float { 50% { transform: translate(13px, -18px) rotate(7deg); } }
 @keyframes rabbit-float { 50% { transform: translate(-13px, 16px) rotate(-8deg); } }
 @keyframes panda-float { 50% { transform: translate(12px, -14px) rotate(7deg); } }
@@ -261,7 +264,7 @@ h1 em { font-style: normal; color: var(--accent); }
   .thanks-symbol.symbol-sparkle { right: 5%; bottom: 10%; }
   .thanks-symbol.symbol-leaf { left: 47%; top: 45%; }
 }
-@media (prefers-reduced-motion: reduce) { .friend-fox, .friend-rabbit, .friend-panda, .thanks-symbol { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .thanks-friend, .thanks-symbol { animation: none; } }
 /* Hero and sticky navigation. */
 .site-header { position: sticky; margin-bottom: -88px; height: 88px; background: transparent; border: 0; transition: background-color .2s, box-shadow .2s; }
 .site-header.is-scrolled, .site-header.menu-open { background: rgb(255 255 255 / 85%); box-shadow: 0 1px 12px rgb(33 47 72 / 10%); backdrop-filter: blur(12px); }

@@ -8,6 +8,8 @@ import { SiteFooter } from './site-footer';
 import { BetaPhoneArt } from "./beta-phone-art";
 import { BookToPhone } from "./book-to-phone";
 import { SceneMotion } from "./scene-motion";
+import { SchoolArt } from "./school-art";
+import { ValidatorChecklist } from "./validator-checklist-art";
 import "./homepage-journeys.css";
 
 const apk = "https://drive.google.com/drive/folders/1mlBSODqiGVck9tzz4bkKqnP7wGJxPH1Y?usp=sharing";
@@ -91,7 +93,7 @@ export default function Home() {
               </div>
             </div>
             <div className="row-art">
-              <Image className="school-art" src="/chainy/school.svg" alt="" width={520} height={360} sizes="(max-width: 700px) 85vw, 420px" />
+              <SchoolArt />
             </div>
           </section>
           <section className="feature-row action-row validators" id="validators" tabIndex={-1} aria-labelledby="validators-title">
@@ -103,7 +105,7 @@ export default function Home() {
               </div>
             </div>
             <div className="row-art">
-              <Image src="/chainy/validator-checklist.svg" alt="" width={512} height={512} sizes="(max-width: 700px) 66vw, 285px" />
+              <ValidatorChecklist />
             </div>
           </section>
         </div>
@@ -112,8 +114,12 @@ export default function Home() {
             <h2 id="thanks-title">A thank-you from Chainy</h2>
             <p>Selected reviewers and beta testers may receive a custom animal avatar that appears in Chainy.</p>
           </div>
-          <div className="thanks-friends" aria-hidden="true" data-motion-scene>
-            <span className="thanks-friend friend-fox" /><span className="thanks-friend friend-penguin" /><span className="thanks-friend friend-rabbit" /><span className="thanks-friend friend-turtle" /><span className="thanks-friend friend-panda" />
+          <div className="thanks-friends" aria-hidden="true">
+            <span className="thanks-friend friend-fox" />
+            <span className="thanks-friend friend-penguin" />
+            <span className="thanks-friend friend-rabbit" />
+            <span className="thanks-friend friend-turtle" />
+            <span className="thanks-friend friend-panda" />
             <svg className="thanks-symbol symbol-star" viewBox="0 0 48 48"><path fill="#ffc928" d="m24 3 6.5 13.3 14.7 2.1-10.6 10.3 2.5 14.6L24 36.4l-13.1 6.9 2.5-14.6L2.8 18.4l14.7-2.1z" /></svg>
             <svg className="thanks-symbol symbol-heart" viewBox="0 0 48 48"><path fill="#f57891" d="M24 42 7 26C-3 16 11 2 24 15 37 2 51 16 41 26Z" /></svg>
             <svg className="thanks-symbol symbol-note" viewBox="0 0 48 48"><path fill="#8f72e8" d="M23 7v23.3a8 8 0 1 1-5-7.4V12l20-5v18.3a8 8 0 1 1-5-7.4V5z" /></svg>

@@ -29,7 +29,7 @@
   border-radius: 50%;
   background: #80e2ed;
   opacity: .36;
-  animation: footer-water-drift 4s ease-in-out;
+  animation: footer-water-drift 4s ease-in-out infinite;
 }
 .footer-island-water span:nth-child(1) { top: 14%; }
 .footer-island-water span:nth-child(2) { top: 50%; left: -25%; animation-delay: .2s; opacity: .22; }
@@ -42,14 +42,14 @@
   border-radius: 50px;
   background: var(--surface);
   opacity: .8;
-  animation: footer-float 4s ease-in-out;
+  animation: footer-float 4s ease-in-out infinite;
 }
 .footer-island-cloud::before, .footer-island-cloud::after { content: ""; position: absolute; bottom: 0; background: inherit; border-radius: 50%; }
 .footer-island-cloud::before { width: 38px; height: 38px; left: 14px; }
 .footer-island-cloud::after { width: 30px; height: 30px; right: 10px; }
 .footer-island-cloud.cloud-left { top: 38%; left: 9%; }
 .footer-island-cloud.cloud-right { top: 37%; right: 9%; animation-delay: .6s; }
-.footer-island-spark, .footer-island-symbol { position: absolute; z-index: 2; animation: footer-float 4s ease-in-out; }
+.footer-island-spark, .footer-island-symbol { position: absolute; z-index: 2; animation: footer-float 4s ease-in-out infinite; }
 .footer-island-spark { color: #ffcf38; font-size: clamp(22px, 3vw, 40px); }
 .footer-island-spark.spark-left { left: 25%; top: 18%; }
 .footer-island-spark.spark-right { right: 25%; top: 16%; animation-delay: .4s; }

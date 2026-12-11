@@ -31,7 +31,7 @@ Give the Android beta the most prominent action and make expert review accessibl
 
 - Use a single responsive page with native links and the supplied Chainy wordmark and app icon.
 - Lead the hero with one short description of Chainy as the next step after the books and one action to join the Android beta.
-- Play decorative animations automatically on entry to view, with a still pose for reduced motion.
+- Loop the host school, expert review checklist, thank-you animals and symbols, and closing island waves and decorations continuously, including while offscreen. Use still poses for reduced motion.
 - Use the story section to explain why learners need a way to practice after reading and how Chainy provides guided lessons, minigames, challenges, and quizzes with feedback.
 - Keep the hero heading clear of the sticky header at phone widths.
 - Explain that the installed beta plays offline and that downloads and updates need internet access.

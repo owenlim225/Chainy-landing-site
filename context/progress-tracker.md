@@ -271,3 +271,8 @@ Public deployment is outside the current spec.
 - Enlarged the four floating learning symbols in the closing island scene.
 - Replaced the colored closing heading text with the official header wordmark.
 - Enlarged the closing wordmark to align with the heading text and changed the heading to the site accent color.
+
+## Participation and closing motion
+
+- Set the school, checklist, five thank-you animals and five symbols, and closing island waves and floating decorations to loop continuously, including while offscreen.
+- Kept the still poses for reduced motion.

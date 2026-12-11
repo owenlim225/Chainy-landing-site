@@ -3,7 +3,7 @@ import Image from "next/image";
 export function FooterIsland() {
   return (
     <section className="footer-island" aria-labelledby="footer-island-title">
-      <div className="footer-island-scene" data-motion-scene>
+      <div className="footer-island-scene">
         <div className="footer-island-water" aria-hidden="true"><span /><span /><span /></div>
         <span className="footer-island-cloud cloud-left" aria-hidden="true" />
         <span className="footer-island-cloud cloud-right" aria-hidden="true" />

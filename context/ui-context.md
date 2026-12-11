@@ -33,7 +33,8 @@ Keep native links, visible keyboard focus, a skip link, and alternative text for
 Use illustrated animal avatars in the thank-you section.
 Keep the full-size illustrated island above the footer.
 Show small social icons inline beside each partner name and provide a floating back-to-top arrow after scrolling.
-Play decorative motion once when its illustration enters view, then return it to a still pose within five seconds.
+Play the reading decorations and Android beta phone animation once when their illustrations enter view.
+Loop the school, checklist, thank-you decorations, and closing island decorations continuously, including while offscreen.
 Use still poses with reduced motion enabled.
 Use shared semantic colors for text, actions, and interaction states while leaving illustration palettes with their artwork.
 The repository-local [Giggle UI skill](../.agents/skills/giggle-ui/SKILL.md) contains the approved illustration guidance.
