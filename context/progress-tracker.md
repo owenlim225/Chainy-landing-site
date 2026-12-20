@@ -2,8 +2,8 @@
 
 ## Current phase
 
-The initial landing page is implemented and verified locally.
-Public deployment is outside the current spec.
+The landing page is implemented with an Android beta path, illustrated activities and original book cover previews.
+The [release workflow](../docs/book-previews-and-release.md) uses GitHub staging before main and the existing Vercel production project.
 
 ## Completed
 
@@ -276,3 +276,62 @@ Public deployment is outside the current spec.
 
 - Set the school, checklist, five thank-you animals and five symbols, and closing island waves and floating decorations to loop continuously, including while offscreen.
 - Kept the still poses for reduced motion.
+
+## Selected island homepage
+
+- Applied the [selected design](selected-landing-research.md) to the default local homepage.
+  The four source previews remain in the separate `codex/chainy-landing-prototype` worktree at `4bdbc37`.
+- Used C’s open island book on A’s blue sky, without a character on the book.
+  Kept B’s reading scene and centered “Meet Chainy” introduction.
+- Adopted D’s alternating phones, beta steps, hosting invitation and expert review without its chapter list.
+  Each phone animates a different activity and shows the original illustration under reduced motion.
+- Separated the five-animal thank-you scene from the final invitation.
+  The beta action above the seated characters leads to the install steps, and the shore continues into the footer.
+  Updated the Cryptita Plays link after confirming the existing learning site and checking the old domain.
+- Verified the hero, story, demo, Android, host, review and closing sections in Edge at phone, tablet and desktop widths.
+  Tested keyboard navigation, pause and resume, reduced motion, and the Android link with JavaScript disabled.
+  The existing build, feedback, host, review and book destinations responded to read-only requests.
+  Lint, the production build and the homepage smoke check passed.
+  The production page passed keyboard and motion checks and had no horizontal overflow across 15 viewport sizes from 320 to 1920 pixels wide.
+  The navigation also fit at 200% text size in five sampled layouts.
+  No forms were submitted and no deployment was made.
+
+## Jumping Chainy, library and phone animations
+
+- Paired A’s jumping character, sun and orbit with “Turn the page. Start playing.” on the default local homepage.
+  The four comparison previews remain separate.
+- Removed decorative icons from labeled actions and added a solid shadow that compresses on press.
+  The pause and back-to-top controls retain their standalone icons.
+- Seated the original readers on a library rug with contact shadows and removed the grass from “Meet Chainy”.
+  The book stays visible when the browser lacks IntersectionObserver.
+- Replaced the three cropped images with inline SVG activities inside stationary phone frames.
+  Assets drop into bins, records connect in sequence and a pointer moves labels onto parcels.
+- Verified changing pixels inside all three screens, unchanged frame positions, pause, resume and reduced motion in Edge.
+  The activities also ran without IntersectionObserver.
+  Checked button press feedback, keyboard navigation, beta links and 15 viewport sizes from 320 to 1920 pixels.
+  Lint, the production build and the homepage smoke check passed locally.
+
+## Homepage copy and heading review
+
+- Compared four headline options and used “Read it. Now play it.” on the local homepage.
+  The [copy review](homepage-copy-review.md) records the alternatives and the reasoning for each section.
+- Introduced both books before asking which details a student would share from a digital wallet.
+  Carried that question through the illustrated lesson, minigame and review quiz.
+- Matched each world description to its animation, explained the APK and clarified the student, host and expert actions.
+  Enlarged the main headings and used indigo emphasis and darker colors from each world’s artwork.
+- Lint, the production build, homepage checks and keyboard navigation passed.
+  Checked 15 viewport sizes from 320 to 1920 pixels and five layouts at 200% text size.
+  Both book destinations, the APK folder and three forms responded to read-only requests.
+  No forms were submitted and no deployment was made.
+
+## Book covers and release workflow
+
+- Added the original *Code Like a Cook* and *Web3 Young Learners Encyclopedia* covers from Cryptita Plays.
+  Both the linked text and matching illustrated books open a preview.
+  Documented artwork credits, local files, the two resource destinations and the staging-to-production sequence.
+- Verified all four triggers on desktop and tablet with a mouse and on touch layouts in portrait and landscape.
+  Tested keyboard focus, Escape, pointer movement into the preview, touch dismissal, reduced motion and the links without JavaScript.
+  Checked viewport widths from 320 to 1440 pixels.
+- Extended the homepage smoke check to validate the cover mappings and image responses.
+  Local lint, production build, smoke checks and browser tests passed before release.
+  See [GitHub commits](https://github.com/owenlim225/Chainy-landing-site/commits/main/) for the promoted revisions and their deployment checks.

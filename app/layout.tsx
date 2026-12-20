@@ -3,8 +3,8 @@ import { SmoothScroll } from "./smooth-scroll";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Chainy | Explore Web3, Blockchain, and AI",
-  description: "Try Chainy's offline Android adventure, share your Web3 playtest feedback, or help review assessment questions for young learners.",
+  title: "Chainy | Learn Web3, Blockchain, and AI Through Play",
+  description: "Chainy turns book lessons into illustrated challenges about Web3, blockchain, and AI. Play offline on Android and get instant quiz feedback. For ages 12–17.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

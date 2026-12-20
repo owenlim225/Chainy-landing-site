@@ -4,6 +4,8 @@ Tracker: [GitHub issue #1](https://github.com/owenlim225/Chainy-landing-site/iss
 
 ## Problem Statement
 
+Students who receive *Code Like a Cook* and the *Web3 Young Learners Encyclopedia* need a next step after reading.
+They need to see how the ideas work, practice a real decision in a game and get timely feedback on their answer.
 Students need one place to get Chainy for Android and tell the team how the Web3 playtest went.
 Educators and subject professionals need a direct route to the assessment review with a clear explanation of the commitment.
 
@@ -30,9 +32,26 @@ Give the Android beta the most prominent action and make expert review accessibl
 ## Implementation Decisions
 
 - Use a single responsive page with native links and the supplied Chainy wordmark and app icon.
-- Lead the hero with one short description of Chainy as the next step after the books and one action to join the Android beta.
+- Open with Chainy leaping in front of the sun against a blue sky.
+  Use “Read it. Now play it.”, one short introduction for first-time visitors and one action to join the Android beta.
+  Describe Chainy as an offline Android adventure for ages 12–17 that turns book lessons into minigames.
+  Give labeled buttons a solid shadow that compresses on press and omit decorative icons.
+  Seat Chainy and Cryptita on a library rug while they read and on the island for the closing invitation.
+- Keep the reading problem and the centered “Meet Chainy” introduction before the three alternating illustrated phones.
+  Keep grass out of the book-to-phone animation.
+  Loop the sorting, record verification and example labeling activities inside stationary phone frames without waiting for a scroll event.
+  Use the header for navigation and omit the prototype chapter list.
 - Loop the host school, expert review checklist, thank-you animals and symbols, and closing island waves and decorations continuously, including while offscreen. Use still poses for reduced motion.
-- Use the story section to explain why learners need a way to practice after reading and how Chainy provides guided lessons, minigames, challenges, and quizzes with feedback.
+- Give the thank-you and the closing invitation separate sections on this page.
+  Place five animal avatars around the thank-you text at all widths.
+  Put the final Android beta link above the seated pair and join the island to the footer with layered waves.
+  Keep the footer links on pale blue.
+- Provide a single header control to pause and resume the illustrations, phone activities and book animation.
+- Lead “What comes after the books?” with both linked titles and explain what each book introduces.
+  Preview the original cover from either the linked title or its matching book in the library.
+  Support hover, keyboard focus and touch, and keep both source destinations accessible.
+  Ask which wallet details a student would share with a friend.
+  Carry the same example into “Meet Chainy” through a guided lesson, a minigame and the instant feedback from a review quiz.
 - Keep the hero heading clear of the sticky header at phone widths.
 - Explain that the installed beta plays offline and that downloads and updates need internet access.
 - Explain that hosted playtest facilitators can collect in-game results by scanning a QR code from each learner’s device.
@@ -49,12 +68,14 @@ Give the Android beta the most prominent action and make expert review accessibl
 
 - Exercise the rendered homepage, the public entry point shared by both audiences. The starter project supplies build and lint scripts.
 - Check desktop and mobile widths for overflow, legibility, and image loading.
+  Verify the four cover triggers, dismissal, source links and fallback links using the [release guide](../docs/book-previews-and-release.md).
 - Navigate with the keyboard and verify the skip link, visible focus, and section targets.
 - Follow the Android beta and validator paths and verify the three external destinations without submitting participant data.
 
 ## Out of Scope
 
-Game development, changes to either questionnaire, a separate waitlist database, and public hosting setup are outside this feature.
+Game development, questionnaire changes and a separate waitlist database are outside this feature.
+Releases use the existing Vercel project after preview verification.
 
 ## Further Notes
 

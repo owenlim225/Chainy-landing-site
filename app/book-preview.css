@@ -1,0 +1,90 @@
+/* Hit areas follow the two printed books on the 600 × 450 library scene. */
+.book-hotspot {
+  position: absolute;
+  min-width: 44px;
+  min-height: 44px;
+}
+.book-cook { left: 21%; top: 62%; width: 20%; height: 19%; }
+.book-web3 { left: 51%; top: 54%; width: 26%; height: 25%; }
+.book-lens {
+  position: absolute;
+  inset: 0;
+  border-radius: 12%;
+  cursor: zoom-in;
+}
+.book-lens svg {
+  position: absolute;
+  bottom: -9px;
+  right: -12px;
+  width: clamp(26px, 2.4vw, 34px);
+  padding: 5px;
+  color: var(--accent);
+  background: white;
+  box-shadow: 0 3px 0 #d3d9ff, 0 5px 8px #212f4826;
+  border-radius: 50%;
+}
+.book-cook .book-lens svg { left: -12px; right: auto; }
+.book-lens:is(:hover, :focus-visible, [aria-expanded="true"]) svg {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 3px 0 var(--accent-edge);
+}
+
+.book-preview {
+  display: none;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 12px 12px 4px;
+  border: 0;
+  border-radius: 22px;
+  width: min(280px, 100vw - 24px, 58dvh);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  background: var(--surface);
+  box-shadow: 0 5px 0 #dce2fa, 0 15px 40px #212f4836;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.book-preview:popover-open { display: block; }
+.book-preview[data-touch] {
+  inset: 0 !important;
+  margin: auto;
+  height: fit-content;
+}
+.book-preview[data-touch]::backdrop { background: rgb(25 42 73 / 42%); }
+.book-preview a { display: block; color: var(--ink); text-decoration: none; }
+.book-preview img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: calc(100dvh - 110px);
+}
+.book-preview .text-link { display: grid; place-items: center; min-height: 44px; text-decoration: underline; }
+.book-preview button {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: var(--ink);
+  background: white;
+  box-shadow: 0 2px 8px #212f4829;
+  cursor: pointer;
+  font: 900 1.5rem/1 Nunito, sans-serif;
+}
+.book-preview button:hover { background: var(--accent); color: white; }
+@media (prefers-reduced-motion: no-preference) {
+  .homepage:not([data-paused]) .book-preview:popover-open {
+    animation: reveal-cover .17s ease-out;
+  }
+}
+@keyframes reveal-cover {
+  from { opacity: 0; transform: translateY(5px) scale(.97); }
+}

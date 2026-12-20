@@ -34,16 +34,16 @@ export function SiteFooter() {
         <nav className="footer-links" aria-label="Footer navigation">
           <section className="footer-explore">
             <h2>Explore</h2>
-            <a href="#story-title">Reading</a>
+            <a href="#story-title">The books</a>
             <a href="#worlds">Game worlds</a>
             <a href="#beta">Android beta</a>
-            <a href="#host">Host playtest</a>
-            <a href="#validators">Validators</a>
+            <a href="#host">Host a playtest</a>
+            <a href="#validators">Expert review</a>
           </section>
           <section className="footer-about">
             <h2>About us</h2>
             <a href="https://kamiyonstudio.com/">Kamiyon Studio</a>
-            <a href="https://www.cryptitaplays.org/">Cryptita Plays</a>
+            <a href="https://cryptitaplays.com/">Cryptita Plays</a>
           </section>
           <section className="footer-policy">
             <h2>Privacy &amp; terms</h2>

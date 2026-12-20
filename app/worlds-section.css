@@ -1,15 +1,179 @@
-.worlds-prototype-item { display: flex; align-items: center; gap: 3rem; padding: 2rem 0; }
-.worlds-prototype-copy { flex: 1; }
-.worlds-prototype-copy h3 { font-size: 2rem; }
-.worlds-prototype-0 .worlds-prototype-item:nth-child(odd) { flex-direction: row-reverse; }
-.world-phone { flex:0 1 55%; width:100%; max-width:610px; padding:10px; border-radius:28px; background:#263a55; box-shadow:0 8px 0 #192a40; container-type:inline-size; }
-.world-phone-screen { position:relative; aspect-ratio:16/9; overflow:hidden; border-radius:20px; background:#dcefff; }
-.worlds-prototype .world-phone-screen > img { width:100%; height:100%; object-fit:contain; padding:18% 4% 2%; border-radius:0; }
-.world-hud { position:absolute; z-index:1; inset:3% 3% auto; display:flex; align-items:center; gap:2%; color:white; font-size:clamp(8px,2.2cqw,13px); line-height:1.15; }
-.world-hud-objective { width:34%; padding:2%; border-radius:7px; background:#3776c8; display:grid; gap:4px; }
-.world-hud-objective small { font-size:.8em; }
-.world-hud-progress { flex:1; text-align:center; background:#c8d8e4; border-radius:20px; color:#24436e; font-weight:800; }
-.world-hud-icons { display:flex; gap:3px; }
-.world-hud-icons span { display:grid; place-items:center; width:2em; height:2em; background:#53bde8; color:#fff3a8; border-radius:6px; font-weight:900; }
-.world-hud-timer { align-self:flex-start; font-weight:800; color:#24436e; }
-@media (max-width: 700px) { .worlds-prototype-item, .worlds-prototype-0 .worlds-prototype-item:nth-child(odd) { flex-direction: column; align-items: stretch; gap: 1.5rem; } .world-phone { max-width: none; } }
+.landing-demo {
+  background: var(--surface-lilac);
+  padding-block: var(--space);
+}
+
+.landing-demo-heading { text-align: center; }
+.landing-demo-heading p { margin-inline: auto; }
+.landing-demo-heading p, .landing-world-copy p {
+  margin-top: 16px;
+  font-size: clamp(1.05rem, 1.5vw, 1.22rem);
+  max-width: 47ch;
+}
+
+.landing-demo-list {
+  display: grid;
+  gap: clamp(44px, 7vw, 84px);
+  margin-top: 46px;
+}
+
+.landing-demo-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(28px, 6vw, 80px);
+}
+
+.landing-demo-illustration {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  background: var(--surface-lilac);
+  border: clamp(7px, .8vw, 12px) solid var(--ink);
+  border-radius: clamp(20px, 3vw, 36px);
+  box-shadow: 0 8px 0 var(--footer-ink), 0 20px 34px rgb(33 47 72 / 14%);
+}
+
+[data-world="web3"] .landing-demo-illustration { background: var(--footer-surface); }
+[data-world="blockchain"] .landing-demo-illustration { background: var(--surface-warm); }
+
+/* Dark shades of the blue, gold and violet pieces inside the phones. */
+[data-world="web3"] h3 { color: #125eb5; }
+[data-world="blockchain"] h3 { color: #9b4c0c; }
+[data-world="ai"] h3 { color: #7137bd; }
+.landing-world-copy p { text-wrap: pretty; }
+
+@media (min-width: 761px) {
+  .landing-demo-card:nth-child(even) .landing-demo-illustration { grid-area: 1 / 2; }
+  .landing-demo-card:nth-child(even) .landing-world-copy { grid-area: 1 / 1; }
+}
+
+@media (max-width: 760px) {
+  .landing-demo-card { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .landing-demo-illustration { width: 100%; }
+  .landing-world-copy { max-width: 36rem; margin-inline: auto; text-align: center; }
+  .landing-world-copy p { margin-inline: auto; }
+}
+
+.world-activity { display: block; width: 100%; height: 100%; }
+.world-sparks, .world-pointer { opacity: 0; }
+.world-label { transform: translateY(14px) scale(.65); }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* One drop per second. Each bin's front and back move together around the asset. */
+  .world-drop { --cycle: 3s ease-in-out var(--delay, 0s) infinite; }
+  .world-drop:nth-of-type(2) { --delay: -2s; }
+  .world-drop:nth-of-type(3) { --delay: -1s; }
+  .world-asset { animation: world-sort var(--cycle); }
+  .world-arrow { animation: world-guide var(--cycle); }
+  .world-bin { transform-origin: 0 214px; animation: world-catch var(--cycle); }
+  .world-drop .world-sparks { animation: world-score var(--cycle); }
+
+  /* Each verified record draws a link towards the next slot. */
+  .world-step { --cycle: 3s ease-in-out var(--delay, 0s) infinite both; }
+  .world-step:nth-of-type(2) { --delay: .88s; }
+  .world-step:nth-of-type(3) { --delay: 1.76s; }
+  .world-sequence { animation: world-first 3s ease-in-out infinite; }
+  .world-step:nth-of-type(2) .world-sequence { animation-name: world-second; }
+  .world-step:nth-of-type(3) .world-sequence { animation-name: world-third; }
+  .world-record { animation: world-join var(--cycle); }
+  .world-link { stroke-dasharray: 1; animation: world-connect var(--cycle); }
+  .world-check { animation: world-confirm var(--cycle); }
+  .world-step .world-sparks { animation: world-verify var(--cycle); }
+
+  /* The pointer hands off at the next tray slot every 1.5 seconds. */
+  .world-delivery {
+    --reach: 149px;
+    --next-row: 104px;
+    --cycle: 6s ease-in-out var(--delay, 0s) infinite;
+  }
+  .world-delivery:nth-of-type(even) { --next-row: -104px; }
+  .world-delivery:nth-of-type(n+3) { --reach: 283px; }
+  .world-delivery:nth-of-type(2) { --delay: -4.5s; }
+  .world-delivery:nth-of-type(3) { --delay: -3s; }
+  .world-delivery:nth-of-type(4) { --delay: -1.5s; }
+  .world-label { animation: world-place var(--cycle); }
+  .world-pointer { animation: world-drag var(--cycle); }
+  .world-delivery .world-sparks { animation: world-label-burst var(--cycle); }
+}
+
+@keyframes world-sort {
+  0%, 64%, 100% { transform: none; opacity: 1; }
+  8% { transform: translateY(-5px) rotate(-5deg); animation-timing-function: ease-in; }
+  31% { transform: translateY(132px) scale(.65) rotate(18deg); opacity: 1; }
+  32% { transform: translateY(132px) scale(.65); opacity: 0; }
+  41% { transform: translateY(-52px) scale(.6); opacity: 0; }
+  57% { transform: translateY(4px) scale(1.04); opacity: 1; }
+}
+@keyframes world-guide {
+  0%, 68%, 100% { transform: none; opacity: 1; }
+  15%, 51% { transform: translateY(13px); opacity: 0; }
+  84% { transform: translateY(6px); }
+}
+@keyframes world-catch {
+  0%, 26%, 43%, 100% { transform: none; }
+  31% { transform: scale(1.08, .82); }
+  37% { transform: scale(.97, 1.07); }
+}
+@keyframes world-score {
+  0%, 26%, 48%, 100% { opacity: 0; transform: scale(.5); }
+  33%, 39% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Let every record stay in the chain until the three clear together. */
+@keyframes world-first {
+  0%, 100% { opacity: 0; }
+  7%, 89% { opacity: 1; }
+}
+@keyframes world-second {
+  0%, 29%, 100% { opacity: 0; }
+  36%, 89% { opacity: 1; }
+}
+@keyframes world-third {
+  0%, 59%, 100% { opacity: 0; }
+  66%, 89% { opacity: 1; }
+}
+@keyframes world-join {
+  0%, 100% { transform: translateY(-85px) scale(.65) rotate(-15deg); opacity: 0; }
+  5% { opacity: 1; }
+  13% { transform: translateY(5px) scale(1.04); }
+  18%, 94% { transform: none; opacity: 1; }
+  99% { transform: scale(.65); opacity: 0; }
+}
+@keyframes world-connect {
+  0%, 20%, 99%, 100% { stroke-dashoffset: 1; opacity: 0; }
+  22% { opacity: 1; }
+  34%, 94% { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes world-confirm {
+  0%, 13%, 99%, 100% { transform: scale(0); }
+  20% { transform: scale(1.18); }
+  24%, 94% { transform: scale(1); }
+}
+@keyframes world-verify {
+  0%, 13%, 33%, 100% { opacity: 0; transform: scale(.6); }
+  19%, 25% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes world-place {
+  0%, 3% { transform: translateX(var(--reach)); opacity: 0; }
+  4% { transform: translateX(var(--reach)); opacity: 1; translate: none; }
+  9% { translate: 0 -17px; }
+  15% { transform: translateY(14px) scale(.58); translate: none; }
+  17%, 79% { transform: translateY(14px) scale(.65); opacity: 1; }
+  88%, 100% { transform: translateY(14px) scale(.3); opacity: 0; }
+}
+@keyframes world-drag {
+  0% { transform: translateX(var(--reach)) scale(.84); opacity: 1; }
+  4% { transform: translateX(var(--reach)) scale(.68); translate: none; }
+  9% { translate: 0 -17px; }
+  15% { transform: translateY(14px) scale(.65); translate: none; }
+  17% { transform: translateY(14px) scale(.78); }
+  25% { transform: translate(var(--reach), var(--next-row)) scale(.84); opacity: 1; }
+  25.01%, 100% { transform: translate(var(--reach), var(--next-row)) scale(.84); opacity: 0; }
+}
+@keyframes world-label-burst {
+  0%, 14%, 25%, 100% { opacity: 0; transform: scale(.4); }
+  17%, 21% { opacity: 1; transform: scale(.9); }
+}

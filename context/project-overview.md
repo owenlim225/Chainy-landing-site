@@ -9,8 +9,9 @@ This one-page site introduces Web3, Blockchain, and AI and gives students and pr
 2. Educators and subject professionals choose **Review questions**, then open the expert form and review 50 questions in one subject.
 3. Schools and community groups choose **Host a beta playtest** to request a guided Web3 visit with Chainy and Cryptita Plays.
 
-The current release scope covers the landing page and links to the existing forms and shared build folder.
-Game changes, a separate waitlist, and public hosting setup are outside this release.
+The current release covers the illustrated landing page, book previews, existing forms and shared build folder.
+The [release guide](../docs/book-previews-and-release.md) covers GitHub staging and Vercel production.
+Game changes and a separate waitlist are outside this release.
 
 - [Landing-page spec](landing-page-spec.md)
 - [Pilot outreach and in-game thank-you spec](pilot-outreach-spec.md)

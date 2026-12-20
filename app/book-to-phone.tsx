@@ -52,7 +52,7 @@ export function BookToPhone() {
 
   useEffect(() => {
     const svg = artwork.current;
-    if (!svg) return;
+    if (!svg || !("IntersectionObserver" in window)) return;
 
     const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
     const animations = svg.querySelectorAll<SVGAnimationElement>("animate, animateTransform");

@@ -15,6 +15,7 @@ export function SmoothScroll() {
   useEffect(() => {
     gsap.registerPlugin(ScrollToPlugin);
     const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
+    const motionEnabled = () => motion.matches && !document.getElementById("top")?.hasAttribute("data-paused");
     let wheelTween: gsap.core.Tween | undefined;
     let sectionTween: gsap.core.Tween | undefined;
     let destination = window.scrollY;
@@ -24,7 +25,7 @@ export function SmoothScroll() {
     let currentVisit: SectionVisit | undefined;
 
     function onSectionClick(event: MouseEvent) {
-      if (!motion.matches || event.defaultPrevented || event.button !== 0 ||
+      if (!motionEnabled() || event.defaultPrevented || event.button !== 0 ||
           event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
           !(event.target instanceof Element)) return;
 
@@ -93,7 +94,7 @@ export function SmoothScroll() {
     }
 
     function onWheel(event: WheelEvent) {
-      if (!motion.matches || !event.cancelable || event.defaultPrevented ||
+      if (!motionEnabled() || !event.cancelable || event.defaultPrevented ||
           event.ctrlKey || event.metaKey || event.shiftKey) return;
 
       const mode = event.deltaMode;
